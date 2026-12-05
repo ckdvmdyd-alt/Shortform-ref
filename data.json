@@ -1,0 +1,2305 @@
+{
+ "feed_date": "2026-12-05",
+ "categories": [
+  "카페 감성",
+  "B급",
+  "밈",
+  "음식 연출",
+  "매장·사장님",
+  "조리·불맛",
+  "메뉴 클로즈업",
+  "시즌·이벤트"
+ ],
+ "counts": {
+  "total": 70,
+  "instagram": 12,
+  "tiktok": 58,
+  "by_category": {
+   "카페 감성": 11,
+   "B급": 18,
+   "밈": 12,
+   "음식 연출": 13,
+   "매장·사장님": 15,
+   "조리·불맛": 10,
+   "메뉴 클로즈업": 19,
+   "시즌·이벤트": 11
+  }
+ },
+ "items": [
+  {
+   "id": "ig:DfBW5_LTwUk",
+   "no": "01",
+   "title": "마라떡볶이 리뉴얼 — 토핑을 한 번에 쏟아붓는 오프닝",
+   "platform": "인스타",
+   "account": "@eungtteok_brand",
+   "url": "https://www.instagram.com/reel/DfBW5_LTwUk/",
+   "duration_s": 32.83,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#토핑폭포",
+    "#마라떡볶이",
+    "#신메뉴"
+   ],
+   "matched_clients": [
+    "청년다방",
+    "문보 핫팟"
+   ],
+   "hook_summary": "오픈 첫 컷에서 마라 토핑 6종을 그릇에 한꺼번에 쏟아붓습니다. 메뉴 설명보다 '쏟는 양'이 먼저 옵니다.",
+   "note": "팔로워 806에서 좋아요 1,906. 계정 힘이 아니라 소재가 퍼진 케이스.",
+   "thumb_path": "thumbs/01.jpg",
+   "video_key": "01",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/01.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DdnxnAwulXu",
+   "no": "02",
+   "title": "가위바위보에서 이긴 사람만 먹는 날",
+   "platform": "인스타",
+   "account": "@sinjeon_official",
+   "url": "https://www.instagram.com/reel/DdnxnAwulXu/",
+   "duration_s": 48.58,
+   "categories": [
+    "B급"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#꽁트",
+    "#직원연기",
+    "#참여이벤트"
+   ],
+   "matched_clients": [
+    "오봉집 신촌점",
+    "청년다방"
+   ],
+   "hook_summary": "“가위바위보에서 이긴 사람만 먹을 수 있는 날” — 규칙을 첫 문장으로 던지고 테이블을 보여줍니다.",
+   "note": "사람 + B급 규칙 + 댓글 이벤트를 한 편에 붙인 표본.",
+   "thumb_path": "thumbs/02.jpg",
+   "video_key": "02",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/02.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DfluCxhKNyz",
+   "no": "03",
+   "title": "POV: 빼빼로 못 받은 날, 마라떡볶이 시켜 먹는 나",
+   "platform": "인스타",
+   "account": "@eungtteok_brand × @eungtteok_official",
+   "url": "https://www.instagram.com/reel/DfluCxhKNyz/",
+   "duration_s": 18.88,
+   "categories": [
+    "밈"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#POV",
+    "#자조",
+    "#기념일"
+   ],
+   "matched_clients": [
+    "청년다방",
+    "아마스빈 철산역점"
+   ],
+   "hook_summary": "“POV: 빼빼로 못 받는 거 진작 깨닫고 마라떡볶이 시켜 먹는 나” — 기념일을 자조 한 줄로 먼저 깝니다.",
+   "note": "좋아요 157에 공유 122. 저장보다 '친구한테 보내기'로 퍼지는 형식.",
+   "thumb_path": "thumbs/03.jpg",
+   "video_key": "03",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/03.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DfY79peq2Oh",
+   "no": "04",
+   "title": "직원이 토핑별로 점수를 매겨봤다",
+   "platform": "인스타",
+   "account": "@eungtteok_brand × @eungtteok_official",
+   "url": "https://www.instagram.com/reel/DfY79peq2Oh/",
+   "duration_s": 35.01,
+   "categories": [
+    "B급",
+    "메뉴 클로즈업"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#직원연기",
+    "#토핑비교",
+    "#점수판"
+   ],
+   "matched_clients": [
+    "청년다방",
+    "산카쿠 가산점"
+   ],
+   "hook_summary": "“마라러버의 응떡 마라떡볶이 점수 매기기” — 토핑마다 점수를 준다는 규칙을 첫 자막에 박습니다.",
+   "note": "직원 1명이면 되는 구성. 토핑 많은 메뉴라면 그대로 복제됩니다.",
+   "thumb_path": "thumbs/04.jpg",
+   "video_key": "04",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/04.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:Deqfc9_hK8M",
+   "no": "05",
+   "title": "[속보] 고속도로 추격전 — 도주 사유는 필크런치",
+   "platform": "인스타",
+   "account": "@bbq_offi",
+   "url": "https://www.instagram.com/reel/Deqfc9_hK8M/",
+   "duration_s": 23.6,
+   "categories": [
+    "B급"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#속보패러디",
+    "#꽁트",
+    "#댓글유도"
+   ],
+   "matched_clients": [
+    "오봉집 신촌점",
+    "정통집"
+   ],
+   "hook_summary": "뉴스 속보 자막으로 시작해, 도주 사유가 “너무 바삭함”이라고 밝힙니다.",
+   "note": "좋아요 1,003에 댓글 645. 꽁트는 댓글을 만들고 댓글은 도달을 만듭니다.",
+   "thumb_path": "thumbs/05.jpg",
+   "video_key": "05",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/05.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DgMudoVFXRr",
+   "no": "06",
+   "title": "POV: 회사에서 눈물 날 때 이겨내는 법",
+   "platform": "인스타",
+   "account": "@kyochon_official",
+   "url": "https://www.instagram.com/reel/DgMudoVFXRr/",
+   "duration_s": 31.47,
+   "categories": [
+    "밈"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#POV",
+    "#직장인밈",
+    "#얼굴없는연출"
+   ],
+   "matched_clients": [
+    "오봉집 신촌점",
+    "춘식당 가로수길본점"
+   ],
+   "hook_summary": "“POV: 회사에서 눈물 날 때 이겨내는 법…인 척하고 책상 밑에서 윙콤비 뜯는 중”.",
+   "note": "얼굴 안 나오는 인물 콘텐츠. 책상·손·화면만으로 B급 감성이 됩니다.",
+   "thumb_path": "thumbs/06.jpg",
+   "video_key": "06",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/06.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DgO6m0sRO6C",
+   "no": "07",
+   "title": "[ㅆㅇㅃ] 수상한 세 글자 — 신메뉴 티저",
+   "platform": "인스타",
+   "account": "@bbq_offi",
+   "url": "https://www.instagram.com/reel/DgO6m0sRO6C/",
+   "duration_s": 16.68,
+   "categories": [
+    "시즌·이벤트",
+    "메뉴 클로즈업"
+   ],
+   "category": "시즌·이벤트",
+   "tags": [
+    "#시즌",
+    "#티저",
+    "#초성퀴즈",
+    "#신메뉴"
+   ],
+   "matched_clients": [
+    "청년다방",
+    "산카쿠 가산점"
+   ],
+   "hook_summary": "전봇대·벽·건물에 붙은 같은 포스터 세 글자만 보여주고 “언제 나오는지 아시는 분을 찾습니다”.",
+   "note": "촬영 없이 포스터 인쇄만으로 만들 수 있어 원가가 거의 0.",
+   "thumb_path": "thumbs/07.jpg",
+   "video_key": "07",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/07.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DgPZLN4Afq9",
+   "no": "08",
+   "title": "“치킨만 드시나여?” — 사이드 조합 먹방",
+   "platform": "인스타",
+   "account": "@kyochon_official × @jjongal.kim",
+   "url": "https://www.instagram.com/reel/DgPZLN4Afq9/",
+   "duration_s": 36.88,
+   "categories": [
+    "메뉴 클로즈업",
+    "음식 연출"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#사이드조합",
+    "#꿀조합",
+    "#객단가"
+   ],
+   "matched_clients": [
+    "민지슈퍼 건대본점",
+    "춘식당 가로수길본점"
+   ],
+   "hook_summary": "“아직도 교촌에서 치킨만 드시나여…?” — 메뉴가 아니라 '사이드 조합'을 판다는 선언으로 시작합니다.",
+   "note": "본품이 아니라 사이드로 만든 37초. 객단가 올릴 카드.",
+   "thumb_path": "thumbs/08.jpg",
+   "video_key": "08",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/08.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DgE5riHDvT3",
+   "no": "09",
+   "title": "소이파닭편육 × 은하수 막걸리 — 식감 4형용사",
+   "platform": "인스타",
+   "account": "@kyochon_official × @balgong1991",
+   "url": "https://www.instagram.com/reel/DgE5riHDvT3/",
+   "duration_s": 29.58,
+   "categories": [
+    "메뉴 클로즈업"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#식감표현",
+    "#페어링",
+    "#안주"
+   ],
+   "matched_clients": [
+    "춘식당 가로수길본점",
+    "민지슈퍼 건대본점"
+   ],
+   "hook_summary": "“새로운 식감, 소이파닭편육”에 오독·부드러움·쫄깃·아삭을 첫 자막에 몰아 넣습니다.",
+   "note": "AI 보조로 만든 브랜드 릴스. 촬영 컷이 부족할 때 메우는 방식의 실제 사례.",
+   "thumb_path": "thumbs/09.jpg",
+   "video_key": "09",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/09.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:DT_0At4jvBP",
+   "no": "10",
+   "title": "“찐사가자!” — 15초 브랜드송 CM",
+   "platform": "인스타",
+   "account": "@jinsagalbi · 진사갈비",
+   "url": "https://www.instagram.com/reel/DT_0At4jvBP/",
+   "duration_s": 15.02,
+   "categories": [
+    "조리·불맛"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#브랜드송",
+    "#숯불",
+    "#상호각인"
+   ],
+   "matched_clients": [
+    "소울갈비 여의도점",
+    "불로부터 목동본점"
+   ],
+   "hook_summary": "“찐사가자!” 후렴 한 소절이 첫 1초. 멜로디 자체가 훅입니다.",
+   "note": "15초에 맞춘 브랜드송. 신메뉴 없이 상호만 각인시킬 때.",
+   "thumb_path": "thumbs/10.jpg",
+   "video_key": "10",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/10.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:Df4baTGCYpX",
+   "no": "11",
+   "title": "겨울 초코 한 잔 — 창가 무드 필름",
+   "platform": "인스타",
+   "account": "@elvn.uae",
+   "url": "https://www.instagram.com/reel/Df4baTGCYpX/",
+   "duration_s": 19.55,
+   "categories": [
+    "카페 감성"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#겨울무드",
+    "#창가",
+    "#무드필름"
+   ],
+   "matched_clients": [
+    "아마스빈 철산역점",
+    "메종 드 미앙"
+   ],
+   "hook_summary": "“Winter moments, a quick stop, and something warm waiting at the window.” 문장으로 계절을 먼저 깔아둡니다.",
+   "note": "제품 클로즈업보다 '겨울 창가' 상황을 먼저 파는 방식.",
+   "thumb_path": "thumbs/11.jpg",
+   "video_key": "11",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/11.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "ig:Deymf4Vpx7J",
+   "no": "12",
+   "title": "로제라볶이 × 청사과주 — 신메뉴 먹방 2분 10초",
+   "platform": "인스타",
+   "account": "@o.haru___ × @yeokjeonbeer_official",
+   "url": "https://www.instagram.com/reel/Deymf4Vpx7J/",
+   "duration_s": 129.58,
+   "categories": [
+    "음식 연출",
+    "메뉴 클로즈업"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#먹방",
+    "#신메뉴",
+    "#매장프로모션"
+   ],
+   "matched_clients": [
+    "민지슈퍼 건대본점",
+    "정통집"
+   ],
+   "hook_summary": "“할맥 오늘 나온 로제라볶이!!!! + 청사과주” — 신메뉴 이름을 감탄부호와 함께 첫 줄에 던집니다.",
+   "note": "좋아요 1만·공유 1.8만. '가서 받을 수 있는 것'이 있어서 퍼집니다.",
+   "thumb_path": "thumbs/12.jpg",
+   "video_key": "12",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/12.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7704576359636552978",
+   "no": "13",
+   "title": "POV: 인스타 감성카페 처음 왔을 때",
+   "platform": "틱톡",
+   "account": "@lily_y0809",
+   "url": "https://www.tiktok.com/@lily_y0809/video/7704576359636552978",
+   "duration_s": 21,
+   "categories": [
+    "밈",
+    "카페 감성"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#POV",
+    "#감성카페",
+    "#공감"
+   ],
+   "matched_clients": [
+    "아마스빈 철산역점",
+    "메종 드 미앙"
+   ],
+   "hook_summary": "'인스타 감성카페'에 처음 들어선 순간의 어색함을 1인칭으로 재연합니다. 카페 이름 없이 상황만으로 공감을 만듭니다.",
+   "note": "카페 신규 오픈 홍보를 '첫 방문 POV'로 포장하면 저장·공유가 붙습니다.",
+   "thumb_path": "thumbs/13.jpg",
+   "video_key": "13",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/13.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7574218519663987989",
+   "no": "14",
+   "title": "크리스마스 감성 한 번에 — 트리 가득한 카페",
+   "platform": "틱톡",
+   "account": "@hyoshinkwak",
+   "url": "https://www.tiktok.com/@hyoshinkwak/video/7574218519663987989",
+   "duration_s": 20,
+   "categories": [
+    "카페 감성",
+    "시즌·이벤트"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#크리스마스",
+    "#트리",
+    "#카페무드"
+   ],
+   "matched_clients": [
+    "아마스빈 철산역점",
+    "메종 드 미앙"
+   ],
+   "hook_summary": "입구부터 천장까지 트리와 오너먼트가 이어지는 동선을 한 컷씩 훑습니다. 첫 프레임이 '여기 가야겠다'를 만듭니다.",
+   "note": "시즌 장식은 설치 후 3일 안에 찍어야 알고리즘이 태워줍니다.",
+   "thumb_path": "thumbs/14.jpg",
+   "video_key": "14",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/14.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7608505111727394068",
+   "no": "15",
+   "title": "중세 유럽으로 순간이동 — 파주 대성당 카페",
+   "platform": "틱톡",
+   "account": "@_ulove__",
+   "url": "https://www.tiktok.com/@_ulove__/video/7608505111727394068",
+   "duration_s": 15,
+   "categories": [
+    "카페 감성"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#유럽감성",
+    "#공간투어",
+    "#파주"
+   ],
+   "matched_clients": [
+    "메종 드 미앙",
+    "포레스트 정방"
+   ],
+   "hook_summary": "문을 열자 대성당 같은 천장이 나오는 원테이크. 공간의 스케일을 먼저 보여주고 메뉴는 뒤에 붙입니다.",
+   "note": "'카페라고 부르기엔' 같은 한 줄이 공간 가치를 올립니다.",
+   "thumb_path": "thumbs/15.jpg",
+   "video_key": "15",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/15.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7621923423207410957",
+   "no": "16",
+   "title": "공항 옆 숲속 카페 — Anotherside",
+   "platform": "틱톡",
+   "account": "@brestriptoparadise",
+   "url": "https://www.tiktok.com/@brestriptoparadise/video/7621923423207410957",
+   "duration_s": 17,
+   "categories": [
+    "카페 감성"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#숲속카페",
+    "#강서",
+    "#브이로그"
+   ],
+   "matched_clients": [
+    "포레스트 정방",
+    "메종 드 미앙"
+   ],
+   "hook_summary": "창밖 나무와 커피잔을 번갈아 보여주며 '공항 옆'이라는 위치 반전을 마지막에 붙입니다.",
+   "note": "위치 반전 한 줄이 저장 이유가 됩니다.",
+   "thumb_path": "thumbs/16.jpg",
+   "video_key": "16",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/16.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7424210437937417480",
+   "no": "17",
+   "title": "반포 Cafe Iro — 분위기·서비스·맛 3박자",
+   "platform": "틱톡",
+   "account": "@jallae__",
+   "url": "https://www.tiktok.com/@jallae__/video/7424210437937417480",
+   "duration_s": 20,
+   "categories": [
+    "카페 감성"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#카페추천",
+    "#디저트",
+    "#공간"
+   ],
+   "matched_clients": [
+    "메종 드 미앙",
+    "아마스빈 철산역점"
+   ],
+   "hook_summary": "지하까지 이어지는 공간을 내려가며 인테리어→디저트→서비스 순서로 3가지를 하나씩 증명합니다.",
+   "note": "카페 리뷰는 '3가지 약속'으로 나누면 끝까지 봅니다.",
+   "thumb_path": "thumbs/17.jpg",
+   "video_key": "17",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/17.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7707307017958051092",
+   "no": "18",
+   "title": "크리스마스 진심녀의 트리사냥 1탄 — 연남 마가렛",
+   "platform": "틱톡",
+   "account": "@siyou.luv",
+   "url": "https://www.tiktok.com/@siyou.luv/video/7707307017958051092",
+   "duration_s": 51,
+   "categories": [
+    "카페 감성",
+    "시즌·이벤트"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#크리스마스",
+    "#트리사냥",
+    "#연남"
+   ],
+   "matched_clients": [
+    "아마스빈 철산역점",
+    "메종 드 미앙"
+   ],
+   "hook_summary": "'크리스마스 진심녀'라는 캐릭터를 세우고 트리를 찾아다니는 시리즈 1편. 다음 편을 기대하게 만듭니다.",
+   "note": "시즌 한정 시리즈물은 3편 묶음으로 예약 발행하면 도달이 붙습니다.",
+   "thumb_path": "thumbs/18.jpg",
+   "video_key": "18",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/18.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7709695322959645973",
+   "no": "19",
+   "title": "영화보다 영화 같은 대구 트리 카페",
+   "platform": "틱톡",
+   "account": "@zzuring2_",
+   "url": "https://www.tiktok.com/@zzuring2_/video/7709695322959645973",
+   "duration_s": 25,
+   "categories": [
+    "카페 감성",
+    "시즌·이벤트"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#크리스마스마을",
+    "#대구",
+    "#포토스팟"
+   ],
+   "matched_clients": [
+    "메종 드 미앙",
+    "포레스트 정방"
+   ],
+   "hook_summary": "'영화보다 더 영화 같은'이라는 카피로 시작해 마을 전체를 세트처럼 보여줍니다.",
+   "note": "지역 카페는 '숨은 마을' 프레임이 저장을 만듭니다.",
+   "thumb_path": "thumbs/19.jpg",
+   "video_key": "19",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/19.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7712778318407290130",
+   "no": "20",
+   "title": "명동 크리스마스 데이트 코스 3곳",
+   "platform": "틱톡",
+   "account": "@mooah_._._",
+   "url": "https://www.tiktok.com/@mooah_._._/video/7712778318407290130",
+   "duration_s": 33,
+   "categories": [
+    "시즌·이벤트",
+    "카페 감성"
+   ],
+   "category": "시즌·이벤트",
+   "tags": [
+    "#시즌",
+    "#데이트코스",
+    "#명동",
+    "#리스트형"
+   ],
+   "matched_clients": [
+    "아마스빈 철산역점",
+    "춘식당 가로수길본점"
+   ],
+   "hook_summary": "칼국수→카페→포토스팟을 번호로 나열하는 리스트형. 한 편에 세 곳을 담아 저장을 유도합니다.",
+   "note": "'코스' 포맷은 우리 매장을 1번에 넣어 노출만 가져오는 데 씁니다.",
+   "thumb_path": "thumbs/20.jpg",
+   "video_key": "20",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/20.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7713957198841400594",
+   "no": "21",
+   "title": "청주 정원 카페 — 베이커리 공간에 크리스마스",
+   "platform": "틱톡",
+   "account": "@daehan_pic",
+   "url": "https://www.tiktok.com/@daehan_pic/video/7713957198841400594",
+   "duration_s": 17,
+   "categories": [
+    "카페 감성",
+    "시즌·이벤트"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#베이커리카페",
+    "#정원",
+    "#청주"
+   ],
+   "matched_clients": [
+    "에틱베이커리",
+    "데일리픽스"
+   ],
+   "hook_summary": "정원을 지나 매장으로 들어가는 동선을 천천히. 빵 진열대에서 멈추는 한 컷이 핵심입니다.",
+   "note": "베이커리 카페는 빵 진열 컷을 3초 안에 넣어야 합니다.",
+   "thumb_path": "thumbs/21.jpg",
+   "video_key": "21",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/21.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7714045685624425749",
+   "no": "22",
+   "title": "호텔 로비가 크리스마스 — 임피리얼 팰리스",
+   "platform": "틱톡",
+   "account": "@sosik.seoul",
+   "url": "https://www.tiktok.com/@sosik.seoul/video/7714045685624425749",
+   "duration_s": 29,
+   "categories": [
+    "카페 감성",
+    "시즌·이벤트"
+   ],
+   "category": "카페 감성",
+   "tags": [
+    "#카페",
+    "#호텔카페",
+    "#크리스마스",
+    "#서울"
+   ],
+   "matched_clients": [
+    "메종 드 미앙",
+    "아마스빈 철산역점"
+   ],
+   "hook_summary": "'올겨울 꼭 가봐야 하는 크리스마스 카페 첫 번째'로 시리즈 시작을 알립니다.",
+   "note": "호텔·대형 공간은 광각 한 컷으로 스케일을 먼저 보여줍니다.",
+   "thumb_path": "thumbs/22.jpg",
+   "video_key": "22",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/22.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7192570173289778433",
+   "no": "23",
+   "title": "치즈 퐁뒤 먹방 — 치즈가 화면을 채우는 클로즈업",
+   "platform": "틱톡",
+   "account": "@tastyhoon",
+   "url": "https://www.tiktok.com/@tastyhoon/video/7192570173289778433",
+   "duration_s": 51,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#치즈폭포",
+    "#먹방",
+    "#ASMR"
+   ],
+   "matched_clients": [
+    "문보 핫팟",
+    "청년다방"
+   ],
+   "hook_summary": "치즈를 들어 올리는 순간을 화면 가득 잡고, 소리를 앞에 둡니다. 얼굴보다 치즈가 주인공입니다.",
+   "note": "치즈·소스는 '늘어나는 길이'가 곧 훅입니다.",
+   "thumb_path": "thumbs/23.jpg",
+   "video_key": "23",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/23.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7597370155680795912",
+   "no": "24",
+   "title": "치즈폭포 돈가스 — 한 입에 늘어나는 치즈",
+   "platform": "틱톡",
+   "account": "@o_onuri",
+   "url": "https://www.tiktok.com/@o_onuri/video/7597370155680795912",
+   "duration_s": 96,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#치즈돈가스",
+    "#먹방",
+    "#클로즈업"
+   ],
+   "matched_clients": [
+    "유미카츠 범계점",
+    "문보 핫팟"
+   ],
+   "hook_summary": "돈가스를 가른 뒤 치즈를 세로로 늘리는 한 컷을 반복해서 보여줍니다.",
+   "note": "같은 동작을 3번 반복하면 각인됩니다.",
+   "thumb_path": "thumbs/24.jpg",
+   "video_key": "24",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/24.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7600037262386040072",
+   "no": "25",
+   "title": "애슐리 치즈돈까스 — 이제 다른 건 못 먹는다",
+   "platform": "틱톡",
+   "account": "@qlqlalal0098",
+   "url": "https://www.tiktok.com/@qlqlalal0098/video/7600037262386040072",
+   "duration_s": 61,
+   "categories": [
+    "음식 연출",
+    "메뉴 클로즈업"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#치즈폭포",
+    "#비교",
+    "#후킹카피"
+   ],
+   "matched_clients": [
+    "유미카츠 범계점",
+    "온리고 별내점"
+   ],
+   "hook_summary": "'이제 다른 치즈돈까스 못 사먹어요'라는 단정형 카피로 시작해 이유를 영상으로 증명합니다.",
+   "note": "단정형 카피는 댓글 논쟁을 만들어 도달을 올립니다.",
+   "thumb_path": "thumbs/25.jpg",
+   "video_key": "25",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/25.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:6717501079782821121",
+   "no": "26",
+   "title": "KFC 치즈폭포 ASMR — 소리로 먼저 당기는 먹방",
+   "platform": "틱톡",
+   "account": "@손새벽",
+   "url": "https://www.tiktok.com/@son0_0/video/6717501079782821121",
+   "duration_s": 59,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#ASMR",
+    "#치즈",
+    "#야식"
+   ],
+   "matched_clients": [
+    "문보 핫팟",
+    "오봉집 반포"
+   ],
+   "hook_summary": "바삭한 소리와 치즈 늘어나는 소리를 첫 3초에 배치합니다. 화면보다 귀가 먼저 반응합니다.",
+   "note": "야식 시간대(21~24시) 예약 발행이 효과적입니다.",
+   "thumb_path": "thumbs/26.jpg",
+   "video_key": "26",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/26.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7699485557142932754",
+   "no": "27",
+   "title": "감자크림치즈 치즈밥 — 협찬형 레시피",
+   "platform": "틱톡",
+   "account": "@chopchops_asmr",
+   "url": "https://www.tiktok.com/@chopchops_asmr/video/7699485557142932754",
+   "duration_s": 51,
+   "categories": [
+    "음식 연출",
+    "메뉴 클로즈업"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#레시피",
+    "#치즈밥",
+    "#협찬"
+   ],
+   "matched_clients": [
+    "문보 핫팟",
+    "민지슈퍼 건대본점"
+   ],
+   "hook_summary": "'치즈 폭포 비주얼 미쳤다'로 시작해 매장 메뉴를 집에서 재현하는 레시피로 풀어냅니다.",
+   "note": "협찬은 레시피형으로 풀면 광고 피로가 적습니다.",
+   "thumb_path": "thumbs/27.jpg",
+   "video_key": "27",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/27.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7618048027260964118",
+   "no": "28",
+   "title": "떡볶이 치즈 먹방 — 해외 반응형 포맷",
+   "platform": "틱톡",
+   "account": "@hammy_bites",
+   "url": "https://www.tiktok.com/@hammy_bites/video/7618048027260964118",
+   "duration_s": 100,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#치즈떡볶이",
+    "#먹방",
+    "#해외반응"
+   ],
+   "matched_clients": [
+    "청년다방",
+    "문보 핫팟"
+   ],
+   "hook_summary": "영어 캡션 한 줄과 함께 치즈 떡볶이를 집어 드는 컷. 국내외 동시에 통하는 무언 포맷입니다.",
+   "note": "자막을 최소화하면 해외 도달이 붙습니다.",
+   "thumb_path": "thumbs/28.jpg",
+   "video_key": "28",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/28.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7094189972437093633",
+   "no": "29",
+   "title": "테스터훈 치즈폭포 리액션 — 표정이 먼저",
+   "platform": "틱톡",
+   "account": "@legendlove.1234",
+   "url": "https://www.tiktok.com/@legendlove.1234/video/7094189972437093633",
+   "duration_s": 49,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#리액션",
+    "#치즈폭포",
+    "#밈"
+   ],
+   "matched_clients": [
+    "문보 핫팟",
+    "청년다방"
+   ],
+   "hook_summary": "먹기 전 표정을 3초 버티고 치즈를 올립니다. 리액션이 음식보다 먼저 터집니다.",
+   "note": "리액션형은 인물 섭외만 되면 반나절에 찍습니다.",
+   "thumb_path": "thumbs/29.jpg",
+   "video_key": "29",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/29.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7715357150343630086",
+   "no": "30",
+   "title": "BBQ 쏘이뿜 신메뉴 — 단짠 간장치킨 광고",
+   "platform": "틱톡",
+   "account": "@ggongyangyam",
+   "url": "https://www.tiktok.com/@ggongyangyam/video/7715357150343630086",
+   "duration_s": 86,
+   "categories": [
+    "메뉴 클로즈업",
+    "시즌·이벤트"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#신메뉴",
+    "#간장치킨",
+    "#광고"
+   ],
+   "matched_clients": [
+    "오봉집 반포",
+    "정통집"
+   ],
+   "hook_summary": "'단짠 러버라면 무조건' 이라는 타깃 선언 뒤에 신메뉴 이름을 배치합니다. 출시일을 자막으로 못 박습니다.",
+   "note": "신메뉴 출시일을 첫 3초 자막에 넣으면 검색 유입이 붙습니다.",
+   "thumb_path": "thumbs/30.jpg",
+   "video_key": "30",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/30.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7715357512630897941",
+   "no": "31",
+   "title": "비비큐 쏘이뿜 먹어봄 — 자극적이지 않은 신메뉴",
+   "platform": "틱톡",
+   "account": "@bwangbwang_ride",
+   "url": "https://www.tiktok.com/@bwangbwang_ride/video/7715357512630897941",
+   "duration_s": 26,
+   "categories": [
+    "메뉴 클로즈업"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#신메뉴리뷰",
+    "#간장치킨",
+    "#솔직후기"
+   ],
+   "matched_clients": [
+    "오봉집 반포",
+    "춘식당 가로수길본점"
+   ],
+   "hook_summary": "'요즘 신메뉴는 자극적인데 이건 다르다'는 비교 프레임으로 시작합니다.",
+   "note": "신메뉴 리뷰는 '기존과 뭐가 다른가' 한 줄이 전부입니다.",
+   "thumb_path": "thumbs/31.jpg",
+   "video_key": "31",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/31.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7715620522117123346",
+   "no": "32",
+   "title": "메가커피 컵어묵탕 — 이제 분식집이 됐네",
+   "platform": "틱톡",
+   "account": "@leeoh_review_",
+   "url": "https://www.tiktok.com/@leeoh_review_/video/7715620522117123346",
+   "duration_s": 17,
+   "categories": [
+    "메뉴 클로즈업"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#편의형메뉴",
+    "#컵어묵",
+    "#출시"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "오색찬란한수제비"
+   ],
+   "hook_summary": "'이제 분식집 다 됐네'라는 한 줄로 카테고리 확장을 짚습니다. 컵을 여는 손 동작이 훅입니다.",
+   "note": "가격이 낮은 신메뉴는 '가성비' 자막을 반드시 넣습니다.",
+   "thumb_path": "thumbs/32.jpg",
+   "video_key": "32",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/32.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7712784620823072052",
+   "no": "33",
+   "title": "써브웨이 써브랩 3종 — 3,900원 한 손 메뉴",
+   "platform": "틱톡",
+   "account": "@hyoppuni",
+   "url": "https://www.tiktok.com/@hyoppuni/video/7712784620823072052",
+   "duration_s": 66,
+   "categories": [
+    "메뉴 클로즈업"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#신메뉴",
+    "#가격강조",
+    "#한손"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "직판장먹거리"
+   ],
+   "hook_summary": "3종을 하나씩 펼쳐 보여주고 마지막에 가격을 붙입니다. 손에 쏙 들어오는 크기를 손으로 증명합니다.",
+   "note": "가격을 마지막에 두면 끝까지 시청률이 올라갑니다.",
+   "thumb_path": "thumbs/33.jpg",
+   "video_key": "33",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/33.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7712406857054194964",
+   "no": "34",
+   "title": "60계치킨 크크크골드 먹방 — 광고형 신메뉴",
+   "platform": "틱톡",
+   "account": "@hitto_eat",
+   "url": "https://www.tiktok.com/@hitto_eat/video/7712406857054194964",
+   "duration_s": 72,
+   "categories": [
+    "메뉴 클로즈업",
+    "음식 연출"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#먹방",
+    "#신메뉴",
+    "#광고"
+   ],
+   "matched_clients": [
+    "오봉집 반포",
+    "정통집"
+   ],
+   "hook_summary": "메뉴를 한 입 물고 반응을 먼저 보여준 뒤 이름을 공개합니다. 광고임을 초반에 밝힙니다.",
+   "note": "광고 표기를 숨기지 않는 편이 댓글 여론이 좋습니다.",
+   "thumb_path": "thumbs/34.jpg",
+   "video_key": "34",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/34.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7712780434022649108",
+   "no": "35",
+   "title": "메가커피 컵치킨 허니 — 또 나온 컵 메뉴",
+   "platform": "틱톡",
+   "account": "@gakgung2foodtv",
+   "url": "https://www.tiktok.com/@gakgung2foodtv/video/7712780434022649108",
+   "duration_s": 31,
+   "categories": [
+    "메뉴 클로즈업"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#컵치킨",
+    "#신메뉴",
+    "#편의형"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "직판장먹거리"
+   ],
+   "hook_summary": "'저번엔 양념, 이번엔 허니'라며 시리즈 맥락을 한 줄로 설명합니다.",
+   "note": "시리즈물은 이전 편을 한 컷 넣어 비교하게 만듭니다.",
+   "thumb_path": "thumbs/35.jpg",
+   "video_key": "35",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/35.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7713108667716963586",
+   "no": "36",
+   "title": "바른치킨 모짜듬푹 치즈 — 치즈 러버 타깃",
+   "platform": "틱톡",
+   "account": "@b_cory_4m_2512",
+   "url": "https://www.tiktok.com/@b_cory_4m_2512/video/7713108667716963586",
+   "duration_s": 111,
+   "categories": [
+    "메뉴 클로즈업",
+    "음식 연출"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#치즈",
+    "#신메뉴",
+    "#타깃선언"
+   ],
+   "matched_clients": [
+    "오봉집 반포",
+    "문보 핫팟"
+   ],
+   "hook_summary": "'치즈 러버는 주목'으로 타깃을 먼저 부르고, 치즈가 늘어나는 컷을 3번 반복합니다.",
+   "note": "타깃을 부르는 첫 문장이 저장률을 올립니다.",
+   "thumb_path": "thumbs/36.jpg",
+   "video_key": "36",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/36.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7706376976751250708",
+   "no": "37",
+   "title": "KFC 닥터둠 콜라보 — 비주얼부터 살벌",
+   "platform": "틱톡",
+   "account": "@yome.foodie",
+   "url": "https://www.tiktok.com/@yome.foodie/video/7706376976751250708",
+   "duration_s": 18,
+   "categories": [
+    "시즌·이벤트",
+    "메뉴 클로즈업"
+   ],
+   "category": "시즌·이벤트",
+   "tags": [
+    "#시즌",
+    "#콜라보",
+    "#한정메뉴",
+    "#비주얼"
+   ],
+   "matched_clients": [
+    "오봉집 반포",
+    "춘식당 가로수길본점"
+   ],
+   "hook_summary": "'KFC에 닥터 둠이 떴다?!' — 콜라보 소식을 놀람으로 먼저 전하고 초록색 비주얼을 바로 보여줍니다.",
+   "note": "콜라보는 상대 브랜드 팬덤까지 끌어옵니다.",
+   "thumb_path": "thumbs/37.jpg",
+   "video_key": "37",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/37.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7675320104711703828",
+   "no": "38",
+   "title": "김밥 50종 라인업 — 선택장애 유발 진열",
+   "platform": "틱톡",
+   "account": "@50gimbab_couple",
+   "url": "https://www.tiktok.com/@50gimbab_couple/video/7675320104711703828",
+   "duration_s": 31,
+   "categories": [
+    "메뉴 클로즈업",
+    "B급"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#라인업",
+    "#선택장애",
+    "#진열"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "직판장먹거리"
+   ],
+   "hook_summary": "'김밥 하나에만 미쳤습니다'라는 선언과 함께 50종을 한 화면에 쏟아냅니다.",
+   "note": "메뉴 수 자체를 훅으로 쓰는 방식. 진열 사진 한 장이면 됩니다.",
+   "thumb_path": "thumbs/38.jpg",
+   "video_key": "38",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/38.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7714522390558035203",
+   "no": "39",
+   "title": "신당동 유일 항아리 돼지갈비 등장",
+   "platform": "틱톡",
+   "account": "@신당동 항아리 돼지갈비",
+   "url": "https://www.tiktok.com/@user1785104261803/video/7714522390558035203",
+   "duration_s": 29,
+   "categories": [
+    "메뉴 클로즈업"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#비주얼특이",
+    "#항아리",
+    "#신당동"
+   ],
+   "matched_clients": [
+    "남동숯불돼지갈비 송파본점",
+    "제주연탄고기 동인천"
+   ],
+   "hook_summary": "항아리 뚜껑을 여는 한 컷으로 '여기만 다르다'를 만듭니다. 그릇이 곧 차별점입니다.",
+   "note": "용기·그릇이 특이하면 그 자체가 썸네일이 됩니다.",
+   "thumb_path": "thumbs/39.jpg",
+   "video_key": "39",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/39.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7714903167938383125",
+   "no": "40",
+   "title": "김포 돈푸더그릴 — 한상 차림부터 남다른 고깃집",
+   "platform": "틱톡",
+   "account": "@hakko.mom",
+   "url": "https://www.tiktok.com/@hakko.mom/video/7714903167938383125",
+   "duration_s": 30,
+   "categories": [
+    "메뉴 클로즈업",
+    "매장·사장님"
+   ],
+   "category": "메뉴 클로즈업",
+   "tags": [
+    "#메뉴",
+    "#한상차림",
+    "#고깃집",
+    "#상차림"
+   ],
+   "matched_clients": [
+    "한미옥",
+    "온리고 별내점"
+   ],
+   "hook_summary": "고기보다 먼저 계란찜·김치찌밥 등 한상 차림을 훑습니다. 반찬 수가 가성비 신호입니다.",
+   "note": "상차림 컷을 먼저 넣으면 '가서 뭘 먹지'가 해결됩니다.",
+   "thumb_path": "thumbs/40.jpg",
+   "video_key": "40",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/40.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7661187742143089922",
+   "no": "41",
+   "title": "K바베큐 국룰 — 불판 위 고기 굽는 47초",
+   "platform": "틱톡",
+   "account": "@K바베큐",
+   "url": "https://www.tiktok.com/@user88635959694/video/7661187742143089922",
+   "duration_s": 47,
+   "categories": [
+    "조리·불맛"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#숯불",
+    "#불맛",
+    "#국룰"
+   ],
+   "matched_clients": [
+    "소울갈비 여의도점",
+    "불로부터 목동본점"
+   ],
+   "hook_summary": "불판에 고기를 올리고 뒤집는 타이밍만 반복합니다. 설명 없이 소리와 기름으로 승부합니다.",
+   "note": "'국룰' 프레임은 댓글에 의견을 부르기 좋습니다.",
+   "thumb_path": "thumbs/41.jpg",
+   "video_key": "41",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/41.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7698878999518301458",
+   "no": "42",
+   "title": "“이런 불판 보셨나요?” — 단 하나뿐인 불판집",
+   "platform": "틱톡",
+   "account": "@mukboss.eat",
+   "url": "https://www.tiktok.com/@mukboss.eat/video/7698878999518301458",
+   "duration_s": 51,
+   "categories": [
+    "조리·불맛",
+    "매장·사장님"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#특이불판",
+    "#매장스토리",
+    "#연매출"
+   ],
+   "matched_clients": [
+    "제주연탄고기 동인천",
+    "뜨돈 마곡점"
+   ],
+   "hook_summary": "불판 클로즈업으로 시작해 '대한민국에 하나뿐'이라는 희소성을 붙이고 매출 이야기로 신뢰를 더합니다.",
+   "note": "희소성 + 숫자(연매출) 조합은 저장을 만듭니다.",
+   "thumb_path": "thumbs/42.jpg",
+   "video_key": "42",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/42.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7700898852584295681",
+   "no": "43",
+   "title": "고깃집이 두꺼운 불판을 쓰는 이유 (협찬)",
+   "platform": "틱톡",
+   "account": "@living_oya",
+   "url": "https://www.tiktok.com/@living_oya/video/7700898852584295681",
+   "duration_s": 36,
+   "categories": [
+    "조리·불맛"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#불판",
+    "#이유형",
+    "#협찬"
+   ],
+   "matched_clients": [
+    "뜨돈 마곡점",
+    "맛나숯불주물럭"
+   ],
+   "hook_summary": "'왜 두꺼운 불판을 쓰는지 알겠음' — 결과를 먼저 말하고 이유를 영상으로 풉니다.",
+   "note": "이유형 콘텐츠는 매장 설비를 콘텐츠로 바꾸는 방법입니다.",
+   "thumb_path": "thumbs/43.jpg",
+   "video_key": "43",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/43.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7615450651014728980",
+   "no": "44",
+   "title": "고기집 불판이 중요한 이유",
+   "platform": "틱톡",
+   "account": "@gojeongjeom01",
+   "url": "https://www.tiktok.com/@gojeongjeom01/video/7615450651014728980",
+   "duration_s": 20,
+   "categories": [
+    "조리·불맛"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#불판",
+    "#정보형",
+    "#고깃집"
+   ],
+   "matched_clients": [
+    "뜨돈 마곡점",
+    "소울갈비 여의도점"
+   ],
+   "hook_summary": "불판 위 기름 흐름을 보여주며 '맛이 반은 불판'이라고 단정합니다.",
+   "note": "정보형은 자막만 잘 써도 촬영이 단순합니다.",
+   "thumb_path": "thumbs/44.jpg",
+   "video_key": "44",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/44.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7617782099256577301",
+   "no": "45",
+   "title": "사장님이 2달마다 불판을 바꾸는 이유",
+   "platform": "틱톡",
+   "account": "@gojeongjeom01",
+   "url": "https://www.tiktok.com/@gojeongjeom01/video/7617782099256577301",
+   "duration_s": 19,
+   "categories": [
+    "조리·불맛",
+    "매장·사장님"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#불판교체",
+    "#장인정신",
+    "#비하인드"
+   ],
+   "matched_clients": [
+    "뜨돈 마곡점",
+    "남동숯불돼지갈비 송파본점"
+   ],
+   "hook_summary": "'2달마다 바꾼다'는 숫자 하나로 관리의 진심을 보여줍니다.",
+   "note": "숫자 하나로 신뢰를 만드는 가장 싼 방법입니다.",
+   "thumb_path": "thumbs/45.jpg",
+   "video_key": "45",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/45.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7688508974353714439",
+   "no": "46",
+   "title": "오산 수레바퀴 불판 고기집",
+   "platform": "틱톡",
+   "account": "@mekge529",
+   "url": "https://www.tiktok.com/@mekge529/video/7688508974353714439",
+   "duration_s": 72,
+   "categories": [
+    "조리·불맛",
+    "매장·사장님"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#특이불판",
+    "#오산",
+    "#회전"
+   ],
+   "matched_clients": [
+    "뜨돈 마곡점",
+    "육판장 스타필드빌리지 운정점"
+   ],
+   "hook_summary": "돌아가는 수레바퀴 불판을 한 컷에 담아 '신기하다'를 유발합니다.",
+   "note": "움직이는 설비는 무조건 첫 2초에 넣습니다.",
+   "thumb_path": "thumbs/46.jpg",
+   "video_key": "46",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/46.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7647819033621941512",
+   "no": "47",
+   "title": "불판에 비빔면 볶아 먹는 고깃집",
+   "platform": "틱톡",
+   "account": "@jameslee0911",
+   "url": "https://www.tiktok.com/@jameslee0911/video/7647819033621941512",
+   "duration_s": 40,
+   "categories": [
+    "조리·불맛",
+    "메뉴 클로즈업"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#마무리볶음",
+    "#비빔면",
+    "#객단가"
+   ],
+   "matched_clients": [
+    "직화장인 교대점",
+    "제주연탄고기 동인천"
+   ],
+   "hook_summary": "고기를 다 먹은 불판에 비빔면을 볶는 마무리 컷을 전면에 세웁니다.",
+   "note": "마무리 메뉴는 객단가를 올리는 가장 쉬운 카드입니다.",
+   "thumb_path": "thumbs/47.jpg",
+   "video_key": "47",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/47.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7712829862951554310",
+   "no": "48",
+   "title": "고깃집에 캠핑장을 차려놓았습니다",
+   "platform": "틱톡",
+   "account": "@busanfoodhere",
+   "url": "https://www.tiktok.com/@busanfoodhere/video/7712829862951554310",
+   "duration_s": 25,
+   "categories": [
+    "조리·불맛",
+    "매장·사장님"
+   ],
+   "category": "조리·불맛",
+   "tags": [
+    "#불맛",
+    "#공간차별",
+    "#캠핑",
+    "#부산"
+   ],
+   "matched_clients": [
+    "포레스트 정방",
+    "산들보리"
+   ],
+   "hook_summary": "실내에 캠핑 텐트가 있는 매장을 보여주며 '고깃집이 아니다' 수준의 반전을 줍니다.",
+   "note": "공간 반전은 저장·태그를 동시에 만듭니다.",
+   "thumb_path": "thumbs/48.jpg",
+   "video_key": "48",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/48.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7511519221394705672",
+   "no": "49",
+   "title": "점장님의 밥상 — 손님 빠진 매장의 요리 타임",
+   "platform": "틱톡",
+   "account": "@jeomjangbapsang",
+   "url": "https://www.tiktok.com/@jeomjangbapsang/video/7511519221394705672",
+   "duration_s": 29,
+   "categories": [
+    "매장·사장님",
+    "조리·불맛"
+   ],
+   "category": "매장·사장님",
+   "tags": [
+    "#사장님",
+    "#점장님",
+    "#직장인밥상",
+    "#비하인드"
+   ],
+   "matched_clients": [
+    "오봉집 신촌점",
+    "하이웨이서울"
+   ],
+   "hook_summary": "'손님이 빠져나간 고요한 매장, 그때부터 시작되는 5성급 한 끼' — 영업 후 시간을 콘텐츠로 씁니다.",
+   "note": "직원·점장을 캐릭터로 만들면 시리즈가 됩니다.",
+   "thumb_path": "thumbs/49.jpg",
+   "video_key": "49",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/49.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7631572150159183122",
+   "no": "50",
+   "title": "손님 “뭐가 맛있어요?”에 시작된 열정 설명회",
+   "platform": "틱톡",
+   "account": "@damyangymh",
+   "url": "https://www.tiktok.com/@damyangymh/video/7631572150159183122",
+   "duration_s": 44,
+   "categories": [
+    "매장·사장님",
+    "B급"
+   ],
+   "category": "매장·사장님",
+   "tags": [
+    "#사장님",
+    "#사장님브이로그",
+    "#메뉴추천",
+    "#현실공감"
+   ],
+   "matched_clients": [
+    "소울갈비 여의도점",
+    "고방채"
+   ],
+   "hook_summary": "손님 질문 한마디에 사장님이 메뉴 설명을 쏟아내는 상황을 코믹하게 담습니다.",
+   "note": "사장님 목소리만으로 만드는 가장 싼 콘텐츠입니다.",
+   "thumb_path": "thumbs/50.jpg",
+   "video_key": "50",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/50.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7702848707326266642",
+   "no": "51",
+   "title": "시험기간 손님을 위한 군산 마라탕 이벤트",
+   "platform": "틱톡",
+   "account": "@marah.go_",
+   "url": "https://www.tiktok.com/@marah.go_/video/7702848707326266642",
+   "duration_s": 32,
+   "categories": [
+    "매장·사장님",
+    "시즌·이벤트"
+   ],
+   "category": "매장·사장님",
+   "tags": [
+    "#사장님",
+    "#동네이벤트",
+    "#시험기간",
+    "#단골"
+   ],
+   "matched_clients": [
+    "문보 핫팟",
+    "청년다방"
+   ],
+   "hook_summary": "'요새 우리 손님들 시험기간이라'로 시작해 단골을 챙기는 이벤트를 알립니다.",
+   "note": "동네 이벤트는 지역 해시태그와 함께 올려야 효과가 있습니다.",
+   "thumb_path": "thumbs/51.jpg",
+   "video_key": "51",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/51.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7638544031085071637",
+   "no": "52",
+   "title": "17년차 족발집 사장 — 쉬는 날에도 불은 안 꺼진다",
+   "platform": "틱톡",
+   "account": "@17년차 족발집 사장",
+   "url": "https://www.tiktok.com/@monster_bibim_jok/video/7638544031085071637",
+   "duration_s": 30,
+   "categories": [
+    "매장·사장님"
+   ],
+   "category": "매장·사장님",
+   "tags": [
+    "#사장님",
+    "#자영업",
+    "#17년차",
+    "#장사이야기"
+   ],
+   "matched_clients": [
+    "정통집",
+    "오족집 수완본점"
+   ],
+   "hook_summary": "'쉬는 날에도 주방 불은 안 꺼집니다' 한 문장으로 업력과 성실을 동시에 말합니다.",
+   "note": "업력 숫자는 신뢰를 가장 빨리 만드는 재료입니다.",
+   "thumb_path": "thumbs/52.jpg",
+   "video_key": "52",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/52.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7637084106987146514",
+   "no": "53",
+   "title": "스시어항 사장님 — “아 때럐해쟤맬래고”",
+   "platform": "틱톡",
+   "account": "@sushiuhang.official",
+   "url": "https://www.tiktok.com/@sushiuhang.official/video/7637084106987146514",
+   "duration_s": 69,
+   "categories": [
+    "매장·사장님",
+    "B급"
+   ],
+   "category": "매장·사장님",
+   "tags": [
+    "#사장님",
+    "#사장님캐릭터",
+    "#초밥",
+    "#말투밈"
+   ],
+   "matched_clients": [
+    "만원수산 건대점",
+    "어담익선"
+   ],
+   "hook_summary": "사장님 특유의 말투를 그대로 살려 캐릭터를 만듭니다. 말버릇이 훅입니다.",
+   "note": "사장님 말투는 편집으로 만들 수 없는 자산입니다.",
+   "thumb_path": "thumbs/53.jpg",
+   "video_key": "53",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/53.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7582095036796390663",
+   "no": "54",
+   "title": "“수정아 나 자르지마~” — 주방 티키타카",
+   "platform": "틱톡",
+   "account": "@sushiuhang.official",
+   "url": "https://www.tiktok.com/@sushiuhang.official/video/7582095036796390663",
+   "duration_s": 82,
+   "categories": [
+    "매장·사장님",
+    "B급"
+   ],
+   "category": "매장·사장님",
+   "tags": [
+    "#주방일상",
+    "#티키타카",
+    "#사장님"
+   ],
+   "matched_clients": [
+    "만원수산 건대점",
+    "어담익선"
+   ],
+   "hook_summary": "주방에서 직원과 주고받는 말을 그대로 붙여 웃음을 만듭니다.",
+   "note": "직원 대화는 소리만 녹음해도 콘텐츠가 됩니다.",
+   "thumb_path": "thumbs/54.jpg",
+   "video_key": "54",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/54.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7688574392745479432",
+   "no": "55",
+   "title": "“사실 당신은 진상이 아니에요”",
+   "platform": "틱톡",
+   "account": "@주백순대국보쌈",
+   "url": "https://www.tiktok.com/@user5309726004587/video/7688574392745479432",
+   "duration_s": 15,
+   "categories": [
+    "밈",
+    "매장·사장님"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#공감",
+    "#손님응대",
+    "#사장님"
+   ],
+   "matched_clients": [
+    "한양감자탕 순대국 다산점",
+    "송자매부대찌개"
+   ],
+   "hook_summary": "손님이 자책하는 상황을 사장이 말로 풀어주는 구성. 위로가 훅입니다.",
+   "note": "응대 콘텐츠는 매장 신뢰를 가장 직접 올립니다.",
+   "thumb_path": "thumbs/55.jpg",
+   "video_key": "55",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/55.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7678224161327811847",
+   "no": "56",
+   "title": "알바생 혼내면 사장만 손해인 이유",
+   "platform": "틱톡",
+   "account": "@wooyirak",
+   "url": "https://www.tiktok.com/@wooyirak/video/7678224161327811847",
+   "duration_s": 46,
+   "categories": [
+    "밈",
+    "B급"
+   ],
+   "category": "밈",
+   "tags": [
+    "#알바공감",
+    "#유머",
+    "#밈"
+   ],
+   "matched_clients": [
+    "오봉집 신촌점",
+    "민지슈퍼 건대본점"
+   ],
+   "hook_summary": "'알바생을 혼내면 사장만 손해'라는 명제를 상황극으로 증명합니다.",
+   "note": "직장·알바 공감은 댓글을 가장 많이 만듭니다.",
+   "thumb_path": "thumbs/56.jpg",
+   "video_key": "56",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/56.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7598812542189702418",
+   "no": "57",
+   "title": "이모님이 손님 상을 엎게 된 사연",
+   "platform": "틱톡",
+   "account": "@muksta_mukja",
+   "url": "https://www.tiktok.com/@muksta_mukja/video/7598812542189702418",
+   "duration_s": 22,
+   "categories": [
+    "B급",
+    "매장·사장님"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#사연형",
+    "#감자탕",
+    "#리뷰"
+   ],
+   "matched_clients": [
+    "한양감자탕 순대국 다산점",
+    "정통집"
+   ],
+   "hook_summary": "'이모님이 상을 엎게 된 사연'이라는 사건성을 먼저 던지고 음식으로 회수합니다.",
+   "note": "사연형 리뷰는 초반 이탈이 적습니다.",
+   "thumb_path": "thumbs/57.jpg",
+   "video_key": "57",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/57.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7219512639049747719",
+   "no": "58",
+   "title": "엄청 친절한 햄버거 직원",
+   "platform": "틱톡",
+   "account": "@yoos_desk",
+   "url": "https://www.tiktok.com/@yoos_desk/video/7219512639049747719",
+   "duration_s": 45,
+   "categories": [
+    "B급"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#꽁트",
+    "#병맛",
+    "#직원연기"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "직판장먹거리"
+   ],
+   "hook_summary": "지나치게 친절한 직원의 응대를 병맛 톤으로 밀어붙입니다.",
+   "note": "병맛 꽁트는 대본 1장이면 됩니다.",
+   "thumb_path": "thumbs/58.jpg",
+   "video_key": "58",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/58.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7216953978502892808",
+   "no": "59",
+   "title": "줄곧 친절한 햄버거 직원 2편",
+   "platform": "틱톡",
+   "account": "@yoos_desk",
+   "url": "https://www.tiktok.com/@yoos_desk/video/7216953978502892808",
+   "duration_s": 46,
+   "categories": [
+    "B급"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#시리즈",
+    "#병맛",
+    "#직원연기"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "직판장먹거리"
+   ],
+   "hook_summary": "1편의 캐릭터를 유지한 채 상황만 바꿔 반복합니다.",
+   "note": "같은 캐릭터 시리즈는 계정 구독으로 이어집니다.",
+   "thumb_path": "thumbs/59.jpg",
+   "video_key": "59",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/59.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7704635129590795541",
+   "no": "60",
+   "title": "현지인 맛집 — 베트남 쌀국수집 연기",
+   "platform": "틱톡",
+   "account": "@__sook_ja",
+   "url": "https://www.tiktok.com/@__sook_ja/video/7704635129590795541",
+   "duration_s": 50,
+   "categories": [
+    "B급",
+    "밈"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#연기",
+    "#해외로컬",
+    "#공감"
+   ],
+   "matched_clients": [
+    "궁림바지락칼국수 경주본점",
+    "오색찬란한수제비"
+   ],
+   "hook_summary": "현지인인 척 주문하는 연기로 시작해 웃음을 만들고, 음식은 마지막에 보여줍니다.",
+   "note": "연기형은 자막 한 줄과 목소리만 있으면 됩니다.",
+   "thumb_path": "thumbs/60.jpg",
+   "video_key": "60",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/60.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7713311017719205143",
+   "no": "61",
+   "title": "이삭토스트 1인칭 알바생 시점",
+   "platform": "틱톡",
+   "account": "@남자 꽃뱀에게 당하",
+   "url": "https://www.tiktok.com/@anthonyitalymanager/video/7713311017719205143",
+   "duration_s": 188,
+   "categories": [
+    "B급"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#1인칭",
+    "#알바시점",
+    "#상황극"
+   ],
+   "matched_clients": [
+    "본만두 천천본점",
+    "직판장먹거리"
+   ],
+   "hook_summary": "손님이 보는 시점 그대로 매장을 담아 몰입을 만듭니다. 3분인데도 끝까지 갑니다.",
+   "note": "1인칭 시점은 매장 동선을 그대로 보여줄 수 있습니다.",
+   "thumb_path": "thumbs/61.jpg",
+   "video_key": "61",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/61.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7681234253157387540",
+   "no": "62",
+   "title": "식당, 건드리지 마세요 — 구워주는 고기집 상황극",
+   "platform": "틱톡",
+   "account": "@우나UP",
+   "url": "https://www.tiktok.com/@oohnaup/video/7681234253157387540",
+   "duration_s": 49,
+   "categories": [
+    "B급"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#상황극",
+    "#고기집",
+    "#공감"
+   ],
+   "matched_clients": [
+    "소울갈비 여의도점",
+    "제주연탄고기 동인천"
+   ],
+   "hook_summary": "'구워주는 고기집'에서 벌어지는 실랑이를 상황극으로. 고기집 특유의 서비스가 소재입니다.",
+   "note": "업종 특유의 문화를 소재로 쓰면 업계 공감이 붙습니다.",
+   "thumb_path": "thumbs/62.jpg",
+   "video_key": "62",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/62.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7696418740170231048",
+   "no": "63",
+   "title": "10년에 한 번 문을 여는 이상한 식당",
+   "platform": "틱톡",
+   "account": "@제로크림",
+   "url": "https://www.tiktok.com/@kangere0/video/7696418740170231048",
+   "duration_s": 61,
+   "categories": [
+    "B급",
+    "매장·사장님"
+   ],
+   "category": "B급",
+   "tags": [
+    "#B급",
+    "#스토리텔링",
+    "#판타지",
+    "#식당"
+   ],
+   "matched_clients": [
+    "고방채",
+    "포레스트 정방"
+   ],
+   "hook_summary": "'10년에 한 번 문을 여는 식당'이라는 설정으로 시작해 실제 식당 이야기를 각색합니다.",
+   "note": "브랜드 스토리를 판타지로 포장하면 광고가 아니게 됩니다.",
+   "thumb_path": "thumbs/63.jpg",
+   "video_key": "63",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/63.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7543452212329041165",
+   "no": "64",
+   "title": "식당 아줌마한테 누나라고 불렀을 때",
+   "platform": "틱톡",
+   "account": "@개그콘서트",
+   "url": "https://www.tiktok.com/@marciagriffin19753/video/7543452212329041165",
+   "duration_s": 39,
+   "categories": [
+    "밈",
+    "B급"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#호칭",
+    "#공감",
+    "#개그"
+   ],
+   "matched_clients": [
+    "나리식당 잠실점",
+    "한미옥"
+   ],
+   "hook_summary": "호칭 하나로 반응이 갈리는 순간을 과장해 웃음을 만듭니다.",
+   "note": "호칭·나이 공감은 전 연령이 반응합니다.",
+   "thumb_path": "thumbs/64.jpg",
+   "video_key": "64",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/64.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7067162889890598150",
+   "no": "65",
+   "title": "외국인의 한국 식당 콩트",
+   "platform": "틱톡",
+   "account": "@mehtapisme",
+   "url": "https://www.tiktok.com/@mehtapisme/video/7067162889890598150",
+   "duration_s": 30,
+   "categories": [
+    "밈",
+    "B급"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#외국인시점",
+    "#콩트",
+    "#한국문화"
+   ],
+   "matched_clients": [
+    "궁림바지락칼국수 경주본점",
+    "서양면옥 연남"
+   ],
+   "hook_summary": "한국 식당 문화를 외국인 시점으로 비틀어 설명합니다.",
+   "note": "외국인 시점은 해외 도달까지 노릴 수 있습니다.",
+   "thumb_path": "thumbs/65.jpg",
+   "video_key": "65",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/65.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7623766271330454802",
+   "no": "66",
+   "title": "댓글에 “벌레” 남겨주세요 — 댓글 유도 밈",
+   "platform": "틱톡",
+   "account": "@꿀끼탱",
+   "url": "https://www.tiktok.com/@kkulkkitaeng/video/7623766271330454802",
+   "duration_s": 41,
+   "categories": [
+    "밈"
+   ],
+   "category": "밈",
+   "tags": [
+    "#댓글유도",
+    "#알고리즘",
+    "#밈"
+   ],
+   "matched_clients": [
+    "청년다방",
+    "오봉집 신촌점"
+   ],
+   "hook_summary": "영상 마지막에 댓글로 특정 단어를 남기게 하는 장치를 넣습니다. 댓글이 도달을 만듭니다.",
+   "note": "댓글 유도 문구는 한 단어로 짧게. 남용하면 역효과입니다.",
+   "thumb_path": "thumbs/66.jpg",
+   "video_key": "66",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/66.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7713958251775266066",
+   "no": "67",
+   "title": "“월급 올려주면 귀가 잘 들릴 것 같은데” (POV)",
+   "platform": "틱톡",
+   "account": "@MZ료코",
+   "url": "https://www.tiktok.com/@mzginzaryoko/video/7713958251775266066",
+   "duration_s": 29,
+   "categories": [
+    "밈",
+    "매장·사장님"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#POV",
+    "#알바생",
+    "#직장인밈"
+   ],
+   "matched_clients": [
+    "오봉집 신촌점",
+    "민지슈퍼 건대본점"
+   ],
+   "hook_summary": "알바생 시점으로 사장님 잔소리를 듣는 상황을 1인칭으로.",
+   "note": "매장 인력 이야기는 우리 업종에서 가장 반응이 좋습니다.",
+   "thumb_path": "thumbs/67.jpg",
+   "video_key": "67",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/67.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7592595586612792594",
+   "no": "68",
+   "title": "알바공감 — 고깃집 알바 시점",
+   "platform": "틱톡",
+   "account": "@jon",
+   "url": "https://www.tiktok.com/@jon07961/video/7592595586612792594",
+   "duration_s": 15,
+   "categories": [
+    "밈",
+    "B급"
+   ],
+   "category": "밈",
+   "tags": [
+    "#밈",
+    "#알바공감",
+    "#고깃집",
+    "#1인칭"
+   ],
+   "matched_clients": [
+    "소울갈비 여의도점",
+    "남동숯불돼지갈비 송파본점"
+   ],
+   "hook_summary": "고깃집 알바가 겪는 상황을 짧게 압축합니다. 15초라 이탈이 없습니다.",
+   "note": "짧은 공감 밈은 매일 올리기 좋은 포맷입니다.",
+   "thumb_path": "thumbs/68.jpg",
+   "video_key": "68",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/68.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7708715439802584327",
+   "no": "69",
+   "title": "맥도날드 크리스마스 신메뉴 — “재탕이잖아요”",
+   "platform": "틱톡",
+   "account": "@맥도날드 리뷰",
+   "url": "https://www.tiktok.com/@user654850376140/video/7708715439802584327",
+   "duration_s": 29,
+   "categories": [
+    "시즌·이벤트",
+    "밈"
+   ],
+   "category": "시즌·이벤트",
+   "tags": [
+    "#시즌",
+    "#시즌메뉴",
+    "#솔직리뷰",
+    "#밈"
+   ],
+   "matched_clients": [
+    "아마스빈 철산역점",
+    "춘식당 가로수길본점"
+   ],
+   "hook_summary": "기대와 달리 익숙한 맛이라는 실망을 웃음으로 풀어냅니다.",
+   "note": "부정 리뷰도 브랜드가 리액션하면 도달이 커집니다.",
+   "thumb_path": "thumbs/69.jpg",
+   "video_key": "69",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/69.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  },
+  {
+   "id": "tt:7323144938298903816",
+   "no": "70",
+   "title": "치즈 챌린지 먹방 — 양으로 압도",
+   "platform": "틱톡",
+   "account": "@쏘영 Ssoyoung",
+   "url": "https://www.tiktok.com/@ssoyoungmukbang/video/7323144938298903816",
+   "duration_s": 72,
+   "categories": [
+    "음식 연출"
+   ],
+   "category": "음식 연출",
+   "tags": [
+    "#음식연출",
+    "#챌린지",
+    "#먹방",
+    "#치즈"
+   ],
+   "matched_clients": [
+    "문보 핫팟",
+    "청년다방"
+   ],
+   "hook_summary": "한 번에 많은 양을 드는 컷으로 스케일을 만듭니다. 챌린지 포맷은 참여를 부릅니다.",
+   "note": "챌린지는 매장 이벤트와 묶으면 전환까지 이어집니다.",
+   "thumb_path": "thumbs/70.jpg",
+   "video_key": "70",
+   "is_inline_video": 1,
+   "feed_date": "2026-12-05",
+   "video_path": "media/2026-12-05/70.mp4",
+   "is_fav": 0,
+   "is_used": 0
+  }
+ ]
+}
