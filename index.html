@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>외식업 숏폼 레퍼런스</title>
+<meta name="description" content="성장엔진 영상팀 · 외식업 숏폼 레퍼런스 보드 (70건 · 8개 고정 카테고리)" />
+<!-- iOS 홈 화면 앱 -->
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="레퍼런스" />
+<meta name="application-name" content="레퍼런스" />
+<meta name="theme-color" content="#15161A" />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png" />
+<style>
+  :root{
+    --paper:#EFEAE0; --paper-2:#E5DED1; --card:#FFFDF8;
+    --ink:#15161A; --ink-2:#4A4C55; --ink-3:#7C7A72;
+    --line:#D6CDBC; --line-2:#C3B9A6;
+    --accent:#F0401C; --accent-soft:#FFE4DA;
+    --good:#0E7A65; --good-soft:#DDF1EC;
+    --fav:#B5179E; --fav-soft:#F7E4F5;
+    --shadow:0 1px 0 rgba(21,22,26,.06), 0 8px 24px -18px rgba(21,22,26,.55);
+    --slate:#15161A; --slate-ink:#F4EFE4;
+    --stripe-a:#15161A; --stripe-b:#F4EFE4;
+    --display:'Black Han Sans','Pretendard',sans-serif;
+    --sans:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    --mono:'Barlow Condensed','Pretendard',sans-serif;
+    --num:'JetBrains Mono','Barlow Condensed',monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0D0F12; --paper-2:#121519; --card:#171A1F;
+      --ink:#F1ECE1; --ink-2:#BCBCB8; --ink-3:#8B8983;
+      --line:#2A2E35; --line-2:#3A3F47;
+      --accent:#FF5A33; --accent-soft:#3A1A10;
+      --good:#4FD3B4; --good-soft:#12332C;
+      --fav:#E36FD0; --fav-soft:#33122D;
+      --shadow:0 1px 0 rgba(0,0,0,.5), 0 10px 30px -20px #000;
+      --slate:#090A0C; --slate-ink:#F1ECE1;
+      --stripe-a:#090A0C; --stripe-b:#D9D3C6;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:radial-gradient(rgba(21,22,26,.055) 1px, transparent 1px);background-size:14px 14px;opacity:.7}
+  @media (prefers-color-scheme: dark){ body::before{opacity:.5} }
+  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 0 150px}
+  @media (min-width:900px){ .wrap{max-width:1180px} }
+
+  header.slate{background:var(--slate);color:var(--slate-ink);position:relative;padding-bottom:18px;border-bottom:4px solid var(--accent)}
+  header.slate::before{content:"";display:block;height:14px;
+    background:repeating-linear-gradient(115deg, var(--stripe-a) 0 14px, var(--stripe-b) 14px 28px);opacity:.95}
+  .slate-in{padding:18px 20px 0}
+  .kicker{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#B9B3A4}
+  .kicker .dot{width:7px;height:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px rgba(240,64,28,.18)}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(26px,7.6vw,44px);line-height:1.02;margin:10px 0 4px;letter-spacing:-.01em}
+  h1 .bar{color:var(--accent)}
+  .sub{margin:0;color:#A9A395;font-size:13px;letter-spacing:.01em}
+  .slate-meta{margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #33363D;border-bottom:1px solid #33363D}
+  .slate-meta div{padding:9px 10px;border-right:1px solid #33363D}
+  .slate-meta div:last-child{border-right:0}
+  .slate-meta dt{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:#8C877B;margin:0 0 2px}
+  .slate-meta dd{margin:0;font-family:var(--num);font-size:18px;font-weight:700;color:#F4EFE4;font-variant-numeric:tabular-nums}
+  .slate-meta dd small{font-family:var(--sans);font-weight:500;font-size:11px;color:#A9A395;margin-left:2px}
+
+  /* ---------- filters ---------- */
+  .filters{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--paper) 94%, transparent);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px}
+  .searchbar{display:flex;gap:7px;align-items:center;padding:0 14px 8px}
+  .searchbar .field{position:relative;flex:1;min-width:0}
+  .searchbar input{
+    width:100%;appearance:none;border:1px solid var(--line-2);background:var(--card);color:var(--ink);
+    font-family:var(--sans);font-size:14px;padding:10px 34px 10px 34px;border-radius:999px;outline:none;
+  }
+  .searchbar input::placeholder{color:var(--ink-3)}
+  .searchbar .mag{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;opacity:.55}
+  .searchbar .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--ink-3);
+    font-size:15px;padding:4px 8px;cursor:pointer;display:none}
+  .searchbar input.hasval + .clear{display:block}
+  .frow{display:flex;gap:7px;overflow-x:auto;padding:0 14px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .frow::-webkit-scrollbar{display:none}
+  .frow.tags{padding-top:5px}
+  .chip{flex:0 0 auto;min-width:0;appearance:none;border:1px solid var(--line-2);background:var(--card);color:var(--ink-2);
+    font-family:var(--sans);font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.15s ease}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .chip.favchip{border-color:color-mix(in srgb, var(--fav) 45%, var(--line-2));color:var(--fav)}
+  .chip.favchip[aria-pressed="true"]{background:var(--fav);border-color:var(--fav);color:#fff}
+  .chip.tag[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .chip .n{font-family:var(--num);font-size:10.5px;opacity:.62;margin-left:4px}
+
+  /* ---------- board ---------- */
+  .board{padding:14px 12px 0;display:grid;gap:14px}
+  @media (min-width:720px){ .board{grid-template-columns:1fr 1fr;padding:18px 18px 0} }
+  @media (min-width:1040px){ .board{grid-template-columns:1fr 1fr 1fr} }
+  .board-head{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:2px 4px -2px}
+  .board-head h2{font-family:var(--mono);font-size:12px;letter-spacing:.2em;margin:0;color:var(--ink-3);font-weight:700;text-transform:uppercase}
+  .board-head .count{font-family:var(--num);font-size:12px;color:var(--ink-3)}
+  .feednote{grid-column:1/-1;font-size:11.5px;line-height:1.5;color:var(--ink-2);background:var(--paper-2);
+    border:1px dashed var(--line-2);border-radius:4px;padding:8px 10px}
+  .feednote b{color:var(--fav)}
+
+  .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:5px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .card.used{background:linear-gradient(var(--good-soft),var(--good-soft)) padding-box}
+  .card.isfav{border-color:color-mix(in srgb, var(--fav) 45%, var(--line))}
+  .clap{display:flex;align-items:center;gap:7px;padding:0 10px;height:26px;
+    background:repeating-linear-gradient(115deg, var(--stripe-a) 0 11px, var(--stripe-b) 11px 22px);filter:saturate(.15) contrast(1.05)}
+  .clap .no{background:var(--slate);color:#F4EFE4;font-family:var(--num);font-weight:700;font-size:11.5px;padding:1px 6px;border-radius:2px;letter-spacing:.04em}
+  .clap .plat{background:var(--card);color:var(--ink-2);font-family:var(--mono);font-size:10px;letter-spacing:.08em;padding:1px 6px;border-radius:2px;white-space:nowrap}
+  .clap .plat.tt{color:#111;background:#F4EFE4}
+  .clap .fav-mark{margin-left:auto;background:var(--fav);color:#fff;font-size:10px;font-weight:700;padding:1px 6px;border-radius:2px;display:none}
+  .card.isfav .fav-mark{display:inline-block}
+
+  .media{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0B0C0E;border-bottom:1px solid var(--line);cursor:pointer;-webkit-user-select:none;user-select:none}
+  .media .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s ease}
+  .media:not(.playing):active .poster{transform:scale(1.02)}
+  .media::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;pointer-events:none;background:linear-gradient(to top, rgba(0,0,0,.66), rgba(0,0,0,0))}
+  .media.playing::after{display:none}
+  .media .badge{position:absolute;left:8px;bottom:8px;z-index:2;font-family:var(--num);font-size:11px;font-weight:700;letter-spacing:.04em;
+    color:#F4EFE4;background:rgba(9,10,12,.74);border-radius:2px;padding:2px 6px;display:inline-flex;align-items:center;gap:5px}
+  .media .badge .pv{font-size:9.5px;opacity:.8;letter-spacing:.02em}
+  .media .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:56px;height:56px;border-radius:50%;border:0;padding:0;cursor:pointer;
+    background:rgba(15,16,20,.58);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 1.5px rgba(255,255,255,.5), 0 10px 26px -10px #000;
+    backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);transition:transform .14s ease, background .14s ease}
+  .media .play svg{width:23px;height:23px;margin-left:3px;fill:currentColor;display:block}
+  .media:not(.playing):active .play{transform:translate(-50%,-50%) scale(.92);background:rgba(240,64,28,.9)}
+  .media .close{position:absolute;right:8px;top:8px;z-index:3;width:27px;height:27px;border-radius:50%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;
+    background:rgba(9,10,12,.7);color:#F4EFE4;font-family:var(--sans);font-size:13px;line-height:1}
+  .media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:block}
+  .media.loading video{background:transparent}
+  .media.loading .play svg{display:none}
+  .media.loading .play::before{content:"";width:22px;height:22px;border-radius:50%;border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;animation:spin .8s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .media .fail{position:absolute;inset:auto 0 0 0;z-index:4;padding:9px 10px;background:rgba(9,10,12,.86);color:#F4EFE4;font-size:11.5px;text-align:center}
+
+  .card-in{padding:12px 13px 0;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-family:var(--display);font-weight:400;font-size:18px;line-height:1.25;margin:0;letter-spacing:-.005em;word-break:keep-all}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:5px;font-family:var(--num);font-size:11px;color:var(--ink-3)}
+  .byline .handle{font-family:var(--sans);font-weight:600;color:var(--ink-2);font-size:11.5px}
+  .byline .sep{opacity:.45}
+  .catrow{display:flex;flex-wrap:wrap;gap:4px}
+  .cattag{font-size:10.5px;font-weight:700;color:var(--ink);background:var(--paper-2);border:1px solid var(--line-2);border-radius:3px;padding:2px 6px}
+  .hook{margin:0;padding:9px 10px 10px;border-left:3px solid var(--accent);background:color-mix(in srgb, var(--accent) 7%, transparent);
+    font-size:13px;line-height:1.5;color:var(--ink);font-weight:600;word-break:keep-all;border-radius:0 3px 3px 0}
+  .hook .hk{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:3px}
+  .tags{display:flex;flex-wrap:wrap;gap:5px}
+  .tag-pill{font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:var(--ink-2);border:1px solid var(--line-2);border-radius:999px;padding:2px 8px;background:transparent;cursor:pointer}
+  .tag-pill:active{opacity:.6}
+  .note{font-size:11.5px;line-height:1.45;color:var(--ink-2);background:var(--paper-2);border:1px dashed var(--line-2);border-radius:3px;padding:7px 9px;word-break:keep-all}
+  .match{border-top:1px solid var(--line);margin-top:2px;padding:8px 10px 9px;background:var(--good-soft);border-radius:3px;display:grid;gap:3px}
+  .match .lab{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--good);font-weight:700}
+  .match .who{font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em;word-break:keep-all}
+  .foot{display:flex;align-items:center;gap:7px;margin-top:auto;padding:10px 12px 11px;border-top:1px solid var(--line)}
+  .src{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;font-weight:700;color:var(--ink-3);
+    text-decoration:none;border-bottom:1px solid var(--line-2);padding-bottom:1px}
+  .btn{appearance:none;cursor:pointer;font-family:var(--sans);border:1px solid var(--line-2);background:transparent;color:var(--ink-2);
+    border-radius:999px;padding:6px 10px;font-size:11.5px;font-weight:700;display:inline-flex;align-items:center;gap:4px;transition:.15s ease}
+  .btn.fav{margin-left:auto}
+  .btn.fav[aria-pressed="true"]{background:var(--fav-soft);border-color:var(--fav);color:var(--fav)}
+  .btn.used[aria-pressed="true"]{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+  .btn svg{width:12px;height:12px;display:block}
+
+  .legend{margin:20px 16px 0;padding:13px 15px;border:1px solid var(--line);border-radius:5px;background:var(--card);display:grid;gap:6px}
+  .legend h4{margin:0 0 2px;font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ink-3);text-transform:uppercase}
+  .legend p{margin:0;font-size:11.5px;line-height:1.55;color:var(--ink-2);word-break:keep-all}
+  .legend p b{color:var(--ink)}
+  .legend .catlist{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+  .legend .catlist span{font-size:11px;font-weight:700;border:1px solid var(--line-2);border-radius:3px;padding:2px 7px;background:var(--paper-2)}
+
+  .dock{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+    background:color-mix(in srgb, var(--slate) 96%, transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    border-top:2px solid var(--accent);display:flex;gap:8px;align-items:stretch}
+  .dock a,.dock button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;text-decoration:none;font-size:12.2px;font-weight:800;letter-spacing:-.01em;padding:11px 8px;border-radius:3px;line-height:1.2;font-family:inherit;cursor:pointer;border:0}
+  .dock .primary{background:var(--accent);color:#fff}
+  .dock .ghost{border:1px solid #3B3F47;color:#E7E1D4;background:#1B1E23;flex:.85;font-size:11.5px}
+  .dock a:active,.dock button:active{transform:translateY(1px)}
+  .sheet{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center}
+  .sheet[hidden]{display:none}
+  .sheet-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+  .sheet-card{position:relative;width:100%;max-width:520px;margin:0 10px 10px;background:var(--card);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;padding:18px 18px 14px;box-shadow:var(--shadow)}
+  .sheet-card h3{font-family:var(--display);font-weight:400;font-size:19px;margin:0 0 10px}
+  .sheet-card ol{margin:0 0 10px;padding-left:18px;font-size:13px;line-height:1.7;color:var(--ink-2)}
+  .sheet-card p{margin:0 0 14px;font-size:12px;line-height:1.6;color:var(--ink-3)}
+  .sheet-ok{width:100%;padding:11px;border:0;border-radius:4px;background:var(--accent);color:#fff;font-family:inherit;font-weight:800;font-size:13px;cursor:pointer}
+  .empty{grid-column:1/-1;text-align:center;padding:40px 20px;color:var(--ink-3);font-size:13px;border:1px dashed var(--line-2);border-radius:5px}
+  .toast{position:fixed;left:50%;bottom:78px;transform:translateX(-50%) translateY(10px);z-index:60;background:var(--slate);color:var(--slate-ink);
+    font-size:12px;padding:9px 14px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s ease}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="slate">
+    <div class="slate-in">
+      <div class="kicker"><span class="dot"></span><span>성장엔진 영상팀 · REF BOARD</span></div>
+      <h1>외식업 숏폼<br><span class="bar">레퍼런스</span> 보드</h1>
+      <p class="sub">15초 이상만 · 우리 거래처 영상 제외 · 8개 고정 카테고리</p>
+      <dl class="slate-meta">
+        <div><dt>FEED</dt><dd id="mFeed">—</dd></div>
+        <div><dt>TAKES</dt><dd id="mTakes">—<small>개</small></dd></div>
+        <div><dt>인스타 / 틱톡</dt><dd id="mPlat">—</dd></div>
+        <div><dt>⭐ 찜</dt><dd id="mFav">—<small>개</small></dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <nav class="filters" aria-label="검색과 필터">
+    <div class="searchbar">
+      <div class="field">
+        <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="제목 또는 #태그 검색 (예: 진사갈비, #카페)" aria-label="제목 또는 해시태그 검색" />
+        <button class="clear" id="qClear" type="button" aria-label="검색어 지우기">✕</button>
+      </div>
+    </div>
+    <div class="frow" id="catRow"></div>
+    <div class="frow tags" id="tagRow"></div>
+  </nav>
+
+  <main class="board" id="board">
+    <div class="board-head"><h2 id="boardTitle">TODAY'S FEED</h2><span class="count" id="shown">—</span></div>
+    <div class="feednote" id="feedNote"></div>
+  </main>
+
+  <section class="legend">
+    <h4>읽는 법 · 운영 규칙</h4>
+    <p><b>HOOK</b>은 첫 1~2초에 시선을 잡는 문장·화면입니다. 카드를 누르면 이 화면 안에서 바로 재생됩니다.</p>
+    <p>원본 길이가 18초를 넘는 영상은 <b>18초 프리뷰</b>만 넣었습니다. 배지에 원본 길이와 프리뷰 표시가 같이 나옵니다. 원본은 <b>원본 보기 ↗</b>로 엽니다.</p>
+    <p><b>⭐ 찜</b>을 누르면 카드 전체가 이 아이폰(브라우저 저장소)에 저장되고 영상·썸네일도 함께 캐시됩니다. 매일 피드가 새로 바뀌어도 <b>찜 보관함</b>에 영상·태그 그대로 남고 검색도 그대로 됩니다. 찜하지 않은 항목만 새 레퍼런스로 교체됩니다.</p>
+    <p><b>써먹음</b>은 이미 기획에 쓴 카드 표시입니다. 레퍼런스는 전부 실제 길이 15초 이상이고, 노션 의뢰시트 94개 업체가 직접 올린 영상은 뺐습니다.</p>
+    <div class="catlist" id="legendCats"></div>
+  </section>
+</div>
+
+<div class="dock">
+  <button class="ghost" id="dockFav" type="button">⭐ 찜 보관함</button>
+  <button class="primary" id="dockInstall" type="button">홈 화면에 추가</button>
+</div>
+<div class="sheet" id="installSheet" hidden>
+  <div class="sheet-bg" data-close></div>
+  <div class="sheet-card" role="dialog" aria-label="홈 화면에 추가">
+    <h3>아이폰 홈 화면에 앱으로 추가</h3>
+    <ol>
+      <li>사파리로 이 페이지를 엽니다.</li>
+      <li>하단 가운데 <b>공유</b> 버튼(□↑)을 누릅니다.</li>
+      <li><b>홈 화면에 추가</b>를 선택하고 <b>추가</b>를 누릅니다.</li>
+    </ol>
+    <p>홈 화면의 <b>레퍼런스</b> 아이콘으로 열면 주소창 없는 앱 화면으로 뜹니다.</p>
+    <button class="sheet-ok" type="button" data-close>확인</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  const CATS = ["카페 감성","B급","밈","음식 연출","매장·사장님","조리·불맛","메뉴 클로즈업","시즌·이벤트"];
+  const SLUG = {"카페 감성":"cafe","B급":"bgrade","밈":"meme","음식 연출":"food","매장·사장님":"story","조리·불맛":"fire","메뉴 클로즈업":"menu","시즌·이벤트":"season"};
+  const PREVIEW_MAX = 18;
+
+  let DATA = null;            // {categories, feed_date, counts, items}
+  let RESULTS = null;         // 서버 검색 결과 (null이면 DATA.items 사용)
+  const state = { cat:"전체", tag:null, q:"", favOnly:false };
+
+  const $ = id => document.getElementById(id);
+  const board = $("board"), catRow = $("catRow"), tagRow = $("tagRow"), shown = $("shown");
+  const boardTitle = $("boardTitle"), feedNote = $("feedNote"), qEl = $("q");
+
+  /* ---------- 저장값 : 찜은 이 기기에 "객체 전체"로 보존 (피드 교체·구버전 파일 정리와 무관) ---------- */
+  const K_FAVS = "srf_favs_v1";       // { [id]: {제목,url,tags,categories,matched_clients,thumb_path,video_path,...} }
+  const K_FAV = id => "fav:" + id, K_USE = id => "used:" + id;
+  const lsGet = k => { try { return localStorage.getItem(k) === "1"; } catch(e){ return false; } };
+  const lsSet = (k,v) => { try { localStorage.setItem(k, v ? "1" : "0"); } catch(e){} };
+  function loadFavs(){ try { const m = JSON.parse(localStorage.getItem(K_FAVS) || "{}"); return (m && typeof m === "object") ? m : {}; } catch(e){ return {}; } }
+  function saveFavs(m){ try { localStorage.setItem(K_FAVS, JSON.stringify(m)); } catch(e){ toast("저장 공간이 부족해 찜을 저장하지 못했습니다"); } }
+  function favCount(){ return Object.keys(loadFavs()).length; }
+
+  /* 찜한 영상·썸네일을 Cache Storage 에도 복사 → 서버 파일이 사라져도 재생 유지 */
+  const MEDIA_CACHE = "srf-fav-media-v1";
+  async function cacheFavMedia(it){
+    if(!("caches" in window)) return;
+    const urls = [it.video_path, it.thumb_path].filter(Boolean).map(u => new URL(u, location.href).href);
+    if(!urls.length) return;
+    try {
+      const c = await caches.open(MEDIA_CACHE);
+      for(const u of urls){ if(!(await c.match(u))) await c.add(u); }
+    } catch(e){}
+  }
+  function warmFavCache(){
+    const saved = loadFavs();
+    Object.keys(saved).slice(0, 80).forEach(id => cacheFavMedia(saved[id]));
+  }
+
+  function toast(msg){
+    const t = $("toast");
+    t.textContent = msg; t.classList.add("on");
+    clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove("on"), 1900);
+  }
+
+  function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function fmtDur(sec){
+    const s = Math.round(Number(sec)||0);
+    return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0");
+  }
+
+  /* ---------- 데이터 소스 : 정적 data.json (GitHub Pages) ---------- */
+  let LOADED_ONCE = false;
+  async function loadFeed(){
+    try {
+      const r = await fetch("data.json?t=" + Date.now(), { cache:"no-store" });
+      if(!r.ok) throw new Error("http " + r.status);
+      applyData(await r.json());
+      LOADED_ONCE = true;
+    } catch(e){
+      if(!LOADED_ONCE && !DATA) board.appendChild(Object.assign(document.createElement("div"), { className:"empty", textContent:"오늘의 피드(data.json)를 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요." }));
+    }
+  }
+  /* 검색·필터는 전부 이 기기에서 계산한다(서버 없음) */
+  function serverSearch(){ RESULTS = null; render(); }
+
+  /* ---------- 데이터 ---------- */
+  function applyData(d){
+    if(!d || !Array.isArray(d.items)) return;
+    const saved = loadFavs();
+    const have = {};
+    // 1) 오늘의 피드 — 찜해 둔 항목은 오늘 정보로 갱신하되 찜 표시·경로는 유지
+    d.items.forEach(it => {
+      have[it.id] = true;
+      it.__feed = true;   // 오늘 피드 소속(보관함 전용 항목과 구분)
+      const s = saved[it.id];
+      if(s){
+        it.is_fav = 1;
+        if(!it.video_path && s.video_path) it.video_path = s.video_path;
+        if(!it.thumb_path && s.thumb_path) it.thumb_path = s.thumb_path;
+        saved[it.id] = Object.assign({}, s, it, { is_fav:1 });
+      }
+      lsSet(K_FAV(it.id), !!it.is_fav);
+      lsSet(K_USE(it.id), !!it.is_used);
+    });
+    // 2) 오늘 피드에 없는 찜 — 보관함에 그대로 이어 붙인다
+    Object.keys(saved).forEach(id => {
+      if(have[id]) return;
+      const s = saved[id];
+      if(!s || !s.id) return;
+      d.items.push(Object.assign({}, s, { is_fav:1, is_used: s.is_used ? 1 : 0 }));
+    });
+    saveFavs(saved);
+    DATA = d;
+    renderHeader();
+    renderLegend();
+    RESULTS = null;
+    render();
+    warmFavCache();
+  }
+
+  function allItems(){ return (RESULTS || (DATA ? DATA.items : [])); }
+
+  function visible(it){
+    if(state.onlyFavTab || state.favOnly){
+      if(!(it.is_fav || lsGet(K_FAV(it.id)))) return false;
+    }
+    if(state.cat !== "전체" && state.cat !== "⭐ 찜 보관함"){
+      const cats = it.categories || [];
+      if(cats.indexOf(state.cat) === -1) return false;
+    }
+    if(state.tag){
+      const t = "#" + state.tag;
+      if((it.tags||[]).indexOf(t) === -1) return false;
+    }
+    if(state.q && RESULTS){
+      return true; // 서버가 이미 걸러줌
+    }
+    if(state.q){
+      const q = state.q.toLowerCase();
+      const hay = [it.title, it.account, it.hook_summary, (it.tags||[]).join(" "), (it.matched_clients||[]).join(" ")].join(" ").toLowerCase();
+      if(hay.indexOf(q) === -1) return false;
+    }
+    return true;
+  }
+
+  /* ---------- 헤더/범례 ---------- */
+  function renderHeader(){
+    const items = DATA ? DATA.items : [];
+    const c = DATA && DATA.counts ? DATA.counts : {};
+    $("mFeed").textContent = (DATA && DATA.feed_date ? DATA.feed_date.slice(5).replace("-",".") : "—");
+    $("mTakes").innerHTML = (c.total != null ? c.total : items.length) + "<small>개</small>";
+    $("mPlat").innerHTML = (c.instagram != null ? c.instagram : "-") + " / " + (c.tiktok != null ? c.tiktok : "-");
+    $("mFav").innerHTML = Math.max(items.filter(i=>i.is_fav).length, favCount()) + "<small>개</small>";
+  }
+  function renderLegend(){
+    const box = $("legendCats"); if(!box) return;
+    const by = (DATA && DATA.counts && DATA.counts.by_category) || {};
+    box.innerHTML = CATS.map(c => `<span>${esc(c)} ${by[c]!=null?by[c]:""}</span>`).join("");
+  }
+
+  /* ---------- 필터 UI ---------- */
+  function chip(label, pressed, cls, onClick, count){
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (cls ? " " + cls : "");
+    b.setAttribute("aria-pressed", pressed ? "true" : "false");
+    b.innerHTML = esc(label) + (count != null ? `<span class="n">${count}</span>` : "");
+    b.addEventListener("click", onClick);
+    return b;
+  }
+
+  function buildFilters(){
+    const items = DATA ? DATA.items : [];
+    const by = (DATA && DATA.counts && DATA.counts.by_category) || {};
+    const favCount = items.filter(i=>i.is_fav).length;
+
+    catRow.innerHTML = "";
+    catRow.appendChild(chip("전체", state.cat === "전체" && !state.favOnly, "", () => { state.cat="전체"; state.favOnly=false; refilter(); }, items.length));
+    catRow.appendChild(chip("⭐ 찜 보관함", state.favOnly, "favchip", () => { state.favOnly=!state.favOnly; if(state.favOnly) state.cat="전체"; refilter(); }, favCount));
+    CATS.forEach(c => {
+      const n = by[c];
+      catRow.appendChild(chip(c, state.cat === c && !state.favOnly, "", () => {
+        state.cat = (state.cat === c) ? "전체" : c; state.favOnly = false; refilter();
+      }, n));
+    });
+
+    tagRow.innerHTML = "";
+    const tags = [];
+    items.forEach(it => (it.tags||[]).forEach(t => { if(tags.indexOf(t) === -1) tags.push(t); }));
+    tags.sort((a,b)=> a.localeCompare(b,"ko")).slice(0, 18).forEach(t => {
+      const name = t.replace(/^#/,"");
+      tagRow.appendChild(chip(t, state.tag === name, "tag", () => {
+        state.tag = (state.tag === name) ? null : name; refilter();
+      }));
+    });
+  }
+
+  function refilter(){
+    buildFilters();
+    if(state.q){ serverSearch(); }
+    else { RESULTS = null; render(); }
+  }
+
+  /* ---------- 재생 ---------- */
+  function pauseOthers(keep){
+    document.querySelectorAll(".media video").forEach(v => { if(v !== keep){ try{ v.pause(); }catch(e){} } });
+  }
+  function mountMedia(media, it){
+    const poster = media.querySelector(".poster"), play = media.querySelector(".play"), badge = media.querySelector(".badge");
+    let url = null;
+    function reset(){
+      const v = media.querySelector("video");
+      if(v){ try{ v.pause(); }catch(e){} v.removeAttribute("src"); try{ v.load(); }catch(e){} v.remove(); }
+      if(url){ try{ URL.revokeObjectURL(url); }catch(e){} url = null; }
+      const x = media.querySelector(".close"); if(x) x.remove();
+      const f = media.querySelector(".fail"); if(f) f.remove();
+      media.classList.remove("playing","loading");
+      poster.style.display = ""; play.style.display = ""; badge.style.display = "";
+    }
+    function fail(){
+      reset();
+      const d = document.createElement("div");
+      d.className = "fail";
+      d.textContent = "영상을 불러오지 못했습니다 · 원본 보기 ↗";
+      media.appendChild(d);
+      setTimeout(()=>{ const f = media.querySelector(".fail"); if(f) f.remove(); }, 3200);
+    }
+    function playVideo(){
+      if(media.querySelector("video")) return;
+      pauseOthers(null);
+      media.classList.add("playing","loading");
+      play.style.display = "none";
+      const v = document.createElement("video");
+      v.poster = it.thumb_path;
+      v.controls = true; v.playsInline = true; v.setAttribute("playsinline",""); v.setAttribute("webkit-playsinline","");
+      v.preload = "auto";
+      v.setAttribute("aria-label", it.title + " 영상");
+      v.addEventListener("play", ()=> pauseOthers(v));
+      v.addEventListener("loadeddata", ()=>{ media.classList.remove("loading"); poster.style.display="none"; badge.style.display="none"; });
+      v.addEventListener("error", ()=>{ if(!url){ fail(); } });
+      media.appendChild(v);
+      const x = document.createElement("button");
+      x.className = "close"; x.type = "button"; x.textContent = "✕"; x.setAttribute("aria-label","영상 닫기");
+      x.addEventListener("click", ev => { ev.stopPropagation(); reset(); });
+      media.appendChild(x);
+      if(!it.video_path){ fail(); return; }
+      v.src = it.video_path;
+      const p = v.play(); if(p&&p.catch) p.catch(()=>{});
+    }
+    media.addEventListener("click", ev => {
+      if(ev.target.closest(".close")) return;
+      if(media.classList.contains("playing")) return;
+      playVideo();
+    });
+    play.addEventListener("click", ev => { ev.stopPropagation(); playVideo(); });
+  }
+
+  /* ---------- 카드 ---------- */
+  function cardEl(it){
+    const el = document.createElement("article");
+    el.className = "card";
+    el.dataset.id = it.id;
+    const fav = it.is_fav ? true : lsGet(K_FAV(it.id));
+    const used = it.is_used ? true : lsGet(K_USE(it.id));
+    if(used) el.classList.add("used");
+    if(fav) el.classList.add("isfav");
+
+    const dur = Number(it.duration_s) || 0;
+    const pv = dur > PREVIEW_MAX ? `<span class="pv">· ${PREVIEW_MAX}초 프리뷰</span>` : "";
+    const catTags = (it.categories||[]).map(c => `<span class="cattag">${esc(c)}</span>`).join("");
+    const tagPills = (it.tags||[]).map(t => `<span class="tag-pill" data-tag="${esc(String(t).replace(/^#/,""))}">${esc(t)}</span>`).join("");
+    const clients = (it.matched_clients||[]);
+
+    el.innerHTML = `
+      <div class="clap">
+        <span class="no">${esc(it.no||"")}</span>
+        <span class="plat ${it.platform === "틱톡" ? "tt" : ""}">${esc(it.platform||"")}</span>
+        <span class="fav-mark">⭐ 찜</span>
+      </div>
+      <div class="media">
+        <img class="poster" src="${esc(it.thumb_path)}" alt="" loading="lazy" decoding="async" width="360" height="640">
+        <span class="badge">${fmtDur(dur)}${pv}</span>
+        <button class="play" type="button" aria-label="${esc(it.title)} 영상 재생">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="card-in">
+        <h3>${esc(it.title)}</h3>
+        <div class="byline"><span class="handle">${esc(it.account||"")}</span><span class="sep">/</span><span>${esc(it.platform||"")} · ${fmtDur(dur)}</span></div>
+        <div class="catrow">${catTags}</div>
+        ${it.hook_summary ? `<p class="hook"><span class="hk">HOOK</span>${esc(it.hook_summary)}</p>` : ""}
+        <div class="tags">${tagPills}</div>
+        ${it.note ? `<div class="note">${esc(it.note)}</div>` : ""}
+        ${clients.length ? `<div class="match"><span class="lab">어울리는 우리 업체</span><span class="who">${clients.map(c=>esc(c)).join(" · ")}</span></div>` : ""}
+      </div>
+      <div class="foot">
+        <a class="src" href="${esc(it.url)}" target="_blank" rel="noopener">원본 보기 ↗</a>
+        <button class="btn fav" type="button" aria-pressed="${fav ? "true" : "false"}">
+          <svg viewBox="0 0 24 24" fill="${fav ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+          찜
+        </button>
+        <button class="btn used" type="button" aria-pressed="${used ? "true" : "false"}">써먹음</button>
+      </div>`;
+
+    const favBtn = el.querySelector(".fav");
+    favBtn.addEventListener("click", async () => {
+      const now = favBtn.getAttribute("aria-pressed") !== "true";
+      favBtn.setAttribute("aria-pressed", now ? "true" : "false");
+      favBtn.querySelector("svg").setAttribute("fill", now ? "currentColor" : "none");
+      el.classList.toggle("isfav", now);
+      lsSet(K_FAV(it.id), now);
+      it.is_fav = now ? 1 : 0;
+      const m = loadFavs();
+      if(now){
+        m[it.id] = Object.assign({}, it, { is_fav:1, saved_at: new Date().toISOString() });
+        toast("⭐ 찜 보관함에 저장했습니다 · 이 기기에 계속 남습니다");
+      } else {
+        delete m[it.id];
+        toast("찜에서 뺐습니다");
+        // 오늘 피드에 없는(보관함에만 있던) 카드는 목록에서도 뺀다
+        if(!it.__feed && DATA){ DATA.items = DATA.items.filter(x => x.id !== it.id); RESULTS = null; }
+      }
+      saveFavs(m);
+      updateFavCount();
+      if(now) cacheFavMedia(it);
+      if(state.favOnly || !it.__feed) render();
+    });
+
+    const useBtn = el.querySelector(".used");
+    useBtn.addEventListener("click", async () => {
+      const now = useBtn.getAttribute("aria-pressed") !== "true";
+      useBtn.setAttribute("aria-pressed", now ? "true" : "false");
+      el.classList.toggle("used", now);
+      lsSet(K_USE(it.id), now);
+      it.is_used = now ? 1 : 0;
+      const fm = loadFavs();
+      if(fm[it.id]){ fm[it.id].is_used = it.is_used; saveFavs(fm); }
+    });
+
+    el.querySelectorAll(".tag-pill").forEach(p => {
+      p.addEventListener("click", () => {
+        const t = p.getAttribute("data-tag");
+        state.tag = (state.tag === t) ? null : t;
+        state.q = ""; qEl.value = ""; qEl.classList.remove("hasval");
+        refilter();
+        window.scrollTo({ top:0, behavior:"smooth" });
+      });
+    });
+
+    mountMedia(el.querySelector(".media"), it);
+    return el;
+  }
+
+  function updateFavCount(){
+    const items = DATA ? DATA.items : [];
+    const n = Math.max(items.filter(i=>i.is_fav).length, favCount());
+    $("mFav").innerHTML = n + "<small>개</small>";
+  }
+
+  function render(){
+    buildFilters();
+    [...board.querySelectorAll(".card, .empty")].forEach(n => n.remove());
+
+    const list = allItems().filter(visible);
+    boardTitle.textContent = state.favOnly ? "⭐ 찜 보관함" : (state.q ? "SEARCH" : "TODAY'S FEED");
+    feedNote.innerHTML = state.favOnly
+      ? '<b>⭐ 찜 보관함</b>은 매일 00:00 피드 교체와 상관없이 계속 남습니다. 여기서 찜을 해제하면 다음 교체 때 빠집니다.'
+      : '오늘의 피드 <b>' + esc(DATA && DATA.feed_date ? DATA.feed_date : "") + '</b> · 매일 00:00 새 레퍼런스로 교체됩니다. <b>⭐ 찜</b>한 카드는 교체 후에도 찜 보관함에 그대로 보존됩니다.';
+
+    if(!list.length){
+      const d = document.createElement("div");
+      d.className = "empty";
+      d.textContent = state.favOnly ? "아직 찜한 레퍼런스가 없습니다. 카드의 ☆ 찜을 눌러 담아 두세요."
+        : (state.q ? "‘" + state.q + "’에 맞는 레퍼런스가 없습니다. #태그나 제목 일부로 다시 검색해 보세요." : "이 조합에 맞는 레퍼런스가 없습니다.");
+      board.appendChild(d);
+    } else {
+      list.forEach(it => board.appendChild(cardEl(it)));
+    }
+    shown.textContent = list.length + " / " + (DATA ? DATA.items.length : list.length) + (RESULTS != null ? " · 서버검색" : "");
+  }
+
+  /* ---------- 검색 입력 ---------- */
+  let tmr = null;
+  qEl.addEventListener("input", () => {
+    state.q = qEl.value.trim();
+    qEl.classList.toggle("hasval", qEl.value.length > 0);
+    clearTimeout(tmr);
+    tmr = setTimeout(() => { state.tag = null; refilter(); }, 220);
+  });
+  $("qClear").addEventListener("click", () => {
+    qEl.value = ""; qEl.classList.remove("hasval"); state.q = ""; refilter(); qEl.focus();
+  });
+  qEl.addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); qEl.blur(); } });
+
+  /* 탭으로 돌아오면 최신 피드로 (앱이 살아있는 탭에서는 load가 다시 안 돌기 때문) */
+  document.addEventListener("visibilitychange", () => { if(document.visibilityState === "visible" && !state.q) loadFeed(); });
+
+  /* ---------- 홈 화면 추가 안내 ---------- */
+  const sheet = $("installSheet");
+  $("dockInstall").addEventListener("click", () => { sheet.hidden = false; });
+  sheet.addEventListener("click", ev => { if(ev.target.closest("[data-close]")) sheet.hidden = true; });
+  $("dockFav").addEventListener("click", () => {
+    state.favOnly = true; state.cat = "전체"; state.tag = null; state.q = ""; qEl.value = ""; qEl.classList.remove("hasval");
+    refilter(); window.scrollTo({ top:0, behavior:"smooth" });
+  });
+
+  /* ---------- PWA ---------- */
+  if("serviceWorker" in navigator){
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(()=>{}));
+  }
+
+  /* ---------- 시작 ---------- */
+  if(window.initialData && Array.isArray(window.initialData.items)){
+    applyData(window.initialData);
+  } else {
+    buildFilters();
+    loadFeed();
+  }
+})();
+</script>
+</body>
+</html>

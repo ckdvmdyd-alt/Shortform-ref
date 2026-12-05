@@ -1,0 +1,21 @@
+{
+  "name": "숏폼 레퍼런스",
+  "short_name": "레퍼런스",
+  "description": "성장엔진 영상팀 외식업 숏폼 레퍼런스 보드 — 70건, 8개 고정 카테고리, 찜 보관함.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait",
+  "background_color": "#EFEAE0",
+  "theme_color": "#15161A",
+  "categories": ["productivity", "reference"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
