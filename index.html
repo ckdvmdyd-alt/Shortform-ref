@@ -415,12 +415,12 @@
     const favCount = items.filter(i=>i.is_fav).length;
 
     catRow.innerHTML = "";
-    catRow.appendChild(chip("전체", state.cat === "전체" && !state.favOnly, "", () => { state.cat="전체"; state.favOnly=false; refilter(); }, items.length));
-    catRow.appendChild(chip("⭐ 찜 보관함", state.favOnly, "favchip", () => { state.favOnly=!state.favOnly; if(state.favOnly) state.cat="전체"; refilter(); }, favCount));
+    catRow.appendChild(chip("전체", state.cat === "전체" && !state.favOnly, "", () => { state.cat="전체"; state.favOnly=false; state.tag=null; refilter(); }, items.length));
+    catRow.appendChild(chip("⭐ 찜 보관함", state.favOnly, "favchip", () => { state.favOnly=!state.favOnly; if(state.favOnly) state.cat="전체"; state.tag=null; refilter(); }, favCount));
     CATS.forEach(c => {
       const n = by[c];
       catRow.appendChild(chip(c, state.cat === c && !state.favOnly, "", () => {
-        state.cat = (state.cat === c) ? "전체" : c; state.favOnly = false; refilter();
+        state.cat = (state.cat === c) ? "전체" : c; state.favOnly = false; state.tag = null; refilter();
       }, n));
     });
 
